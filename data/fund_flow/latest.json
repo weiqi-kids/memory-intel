@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-11-23T20:03:36",
+  "updated_at": "2026-11-24T19:29:35",
   "etfs": {
     "SMH": {
       "name": "VanEck Semiconductor ETF",
-      "latest_price": 458.79,
-      "daily_change_pct": 14.68,
-      "flow_5d": -414257905,
-      "flow_20d": -1637318858,
+      "latest_price": 429.47,
+      "daily_change_pct": -6.39,
+      "flow_5d": -669491156,
+      "flow_20d": -1944521041,
       "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-10-13",
-          "flow": -55628709,
-          "volume": 4383665,
-          "change_pct": -2.15
-        },
         {
           "date": "2026-10-14",
           "flow": -166807490,
@@ -188,23 +182,23 @@
           "flow": 853423249,
           "volume": 14531300,
           "change_pct": 14.68
+        },
+        {
+          "date": "2026-11-24",
+          "flow": -300036339,
+          "volume": 10233163,
+          "change_pct": -6.39
         }
       ]
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
-      "latest_price": 139.3,
-      "daily_change_pct": 12.88,
-      "flow_5d": -478104497,
-      "flow_20d": -9889656413,
+      "latest_price": 129.98,
+      "daily_change_pct": -6.69,
+      "flow_5d": -858623196,
+      "flow_20d": -10315315875,
       "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-10-13",
-          "flow": -45931666,
-          "volume": 3671596,
-          "change_pct": -2.29
-        },
         {
           "date": "2026-10-14",
           "flow": -142902615,
@@ -378,23 +372,23 @@
           "flow": 914166048,
           "volume": 57494720,
           "change_pct": 12.88
+        },
+        {
+          "date": "2026-11-24",
+          "flow": -412801608,
+          "volume": 44292018,
+          "change_pct": -6.69
         }
       ]
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor ETF",
-      "latest_price": 75.09,
-      "daily_change_pct": 13.38,
-      "flow_5d": -1354710,
-      "flow_20d": -44050429,
+      "latest_price": 70.15,
+      "daily_change_pct": -6.58,
+      "flow_5d": -14816720,
+      "flow_20d": -58316034,
       "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-10-13",
-          "flow": -1090735,
-          "volume": 491322,
-          "change_pct": -2.3
-        },
         {
           "date": "2026-10-14",
           "flow": -2549165,
@@ -568,6 +562,12 @@
           "flow": 28634014,
           "volume": 3231830,
           "change_pct": 13.38
+        },
+        {
+          "date": "2026-11-24",
+          "flow": -14000785,
+          "volume": 2834167,
+          "change_pct": -6.58
         }
       ]
     }

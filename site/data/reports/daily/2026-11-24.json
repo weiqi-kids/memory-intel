@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T19:29:42.383800Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tsmc-2026-11-24-015",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及",
+        "涉及產能"
+      ],
+      "title": "TSMC eyes US$22.6 billion Texas campus for 2nm chips",
+      "companies": [
+        "tsmc",
+        "onsemi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261124VL226/tsmc-texas-arizona-investment-manufacturing.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "nvidia-2026-11-24-025",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及",
+        "涉及產能"
+      ],
+      "title": "ASML warns US MATCH Act could backfire, leaving China's fabs running beyond its control",
+      "companies": [
+        "nvidia",
+        "asml"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261124PD226.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "skhynix-2026-11-24-026",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及 HBM",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Analysis: Samsung, SK Hynix look beyond Nvidia as Huang returns",
+      "companies": [
+        "skhynix",
+        "samsung",
+        "google",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "nvidia",
+          "google"
+        ],
+        "suppliers": [
+          "nvidia",
+          "samsung",
+          "skhynix"
+        ]
+      },
+      "topics": [
+        "hbm",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261124VL217/nvidia-samsung-jensen-huang-sk-hynix-ceo.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "skhynix-2026-11-24-028",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及 HBM",
+        "涉及產能"
+      ],
+      "title": "Micron steps up HBM investment in Taiwan, Singapore",
+      "companies": [
+        "skhynix",
+        "micron",
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261124VL216/micron-hbm-investment-taiwan-production.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "skhynix-2026-11-24-049",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "Samsung And SK hynix Face Labor Crunch For Its Semiconductor Mega-Projects; South Korea Reportedly Meeting 260,000 Workforce Requirement Through Retired Soldiers",
+      "companies": [
+        "skhynix",
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/samsung-sk-hynix-face-labor-crunch-260000-workers-retired-soldiers/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 33,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.1,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "euv": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ai_memory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "samsung",
+      "to": "skhynix",
+      "relation": "supplier_customer",
+      "co_mention_count": 3,
+      "topics": [
+        "hbm",
+        "industry_general",
+        "capacity",
+        "capex",
+        "earnings"
+      ]
+    },
+    {
+      "from": "intel",
+      "to": "nvidia",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "inventory"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 58,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 46,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 15
+      },
+      {
+        "id": "samsung",
+        "count": 6
+      },
+      {
+        "id": "intel",
+        "count": 4
+      },
+      {
+        "id": "skhynix",
+        "count": 3
+      },
+      {
+        "id": "apple",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 33
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "capacity",
+        "count": 5
+      },
+      {
+        "id": "capex",
+        "count": 5
+      },
+      {
+        "id": "ddr5",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 82,
+    "too_old": 66,
+    "gate1_blocked": 55,
+    "gate2_blocked": 48,
+    "passed": 59,
+    "pass_rate": "25.9%",
+    "gate2_block_rate": "21.1%",
+    "gate2_samples": [
+      "2026.11.24Tokyo Electron Receives the 2026 TSMC Excellent Performance AwardTopicsProducts / Services",
+      "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+      "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "NVIDIA RTX Spark Compact Desktops Out Now",
+      "Ian Buck Kicks Off NVIDIAâs Week at SC26 as Science Enters the Age of Agents"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 58 則事件，焦點為輝達、三星、英特爾相關動態：「TSMC eyes US$22.6 billion Texas campus for 2nm chips」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "TSMC eyes US$22.6 billion Texas campus for 2nm chips（產能、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "ASML warns US MATCH Act could backfire, leaving China's fabs running beyond i...（資本支出、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
