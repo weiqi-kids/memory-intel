@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T18:36:57.805643Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "skhynix-2026-11-25-014",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及 HBM",
+        "涉及產能"
+      ],
+      "title": "The state of China's memory industry in 2026",
+      "companies": [
+        "skhynix",
+        "ymtc",
+        "cxmt",
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache"
+    },
+    {
+      "rank": 2,
+      "event_id": "tsmc-2026-11-25-017",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及",
+        "涉及產能"
+      ],
+      "title": "Texas comptroller backs US$354 million tax break for TSMC",
+      "companies": [
+        "tsmc",
+        "onsemi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261125VL228/tsmc-texas-investment-tax-incentive-arizona.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-25-003",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "涉及 HBM",
+        "情緒極端"
+      ],
+      "title": "Chip Industry Technical Paper Roundup: Nov. 25",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/"
+    },
+    {
+      "rank": 4,
+      "event_id": "intel-2026-11-25-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Husband of Jensen Huang’s mistress has much more significant Chinese intelligence connections than her, report claims",
+      "companies": [
+        "intel",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/tech-industry/big-tech/husband-of-jensen-huangs-mistress-has-much-more-significant-chinese-intelligence-connections-than-her-report-claims-us-officials-warn-he-was-asset-with-ministry-of-state-security-connections"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-25-018",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "Infrared cash cow funds Kinko Optical's push into CPO, AR, and LEO satellites",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261125PD219/kinko-optical-cpo-leo-business-ar-glasses.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 36,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    },
+    "shortage": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.14,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "intel",
+      "to": "nvidia",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 59,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 47,
+      "negative": 8
+    },
+    "top_companies": [
+      {
+        "id": "intel",
+        "count": 10
+      },
+      {
+        "id": "nvidia",
+        "count": 9
+      },
+      {
+        "id": "tsmc",
+        "count": 5
+      },
+      {
+        "id": "amd",
+        "count": 3
+      },
+      {
+        "id": "cxmt",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 36
+      },
+      {
+        "id": "earnings",
+        "count": 10
+      },
+      {
+        "id": "capex",
+        "count": 7
+      },
+      {
+        "id": "hbm",
+        "count": 3
+      },
+      {
+        "id": "shortage",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 82,
+    "too_old": 68,
+    "gate1_blocked": 59,
+    "gate2_blocked": 40,
+    "passed": 61,
+    "pass_rate": "26.8%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "2026.11.24Tokyo Electron Receives the 2026 TSMC Excellent Performance AwardTopicsProducts / Services",
+      "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+      "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "NVIDIA RTX Spark Compact Desktops Out Now",
+      "Dell Technologies to Present at Investor Conferences in December"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 59 則事件，焦點為英特爾、輝達、台積電相關動態：「The state of China's memory industry in 2026」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "The state of China's memory industry in 2026（HBM、資本支出、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "Texas comptroller backs US$354 million tax break for TSMC（產能、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "缺貨話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
