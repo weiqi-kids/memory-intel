@@ -1,5 +1,419 @@
 [
   {
+    "id": "unknown-2026-11-28-001",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "GTA: Grand Three Assumptions",
+    "summary": "\n\t\t\t\t\t\t<p>GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms.</p>\n<p>The post <a href=\"https://www.eetimes.com/gta",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/gta-grand-three-assumptions/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-11-28-002",
+    "date": "2026-11-28",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+    "summary": "\n                             Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being und",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-003",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+    "summary": "\n                             The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027. \n  ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-004",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
+    "summary": "Debate over critical minerals has centered on metals and metalloids such as lithium, cobalt, rare earths, graphite, gallium, and germanium, as if geopolitical rivalry played out only in battery electr",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-005",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "shortage",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
+    "summary": "<p class=\"P1\" data-path-to-node=\"3\">The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medi",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-11-28-006",
+    "date": "2026-11-28",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+    "summary": "For Taiwan's AI-server manufacturers, Southeast Asia has long represented an industrial hedge against the geopolitical uncertainties surrounding US-China technological competition.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-11-28-007",
+    "date": "2026-11-28",
+    "companies": [
+      "skhynix",
+      "samsung"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix pursue different DRAM designs",
+    "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked mem",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-11-28-008",
+    "date": "2026-11-28",
+    "companies": [
+      "samsung",
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung hesitates to take on Nvidia in robot chips",
+    "summary": "South Korea asked Samsung Electronics in October to develop a domestic alternative to Nvidia's Jetson Thor robotics computing platform, but the chipmaker expressed reservations over market demand, Sou",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-009",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
+    "summary": "LG AI Research is automating data preparation, building expert foundation models, and setting up an autonomous laboratory to ease the burden on companies that want to deploy AI and keep using it, part",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-010",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "dram_price",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "GenAI fails to spur upgrades as smartphone shipments face 2027 decline",
+    "summary": "Rising memory prices are expected to drive a more than 15% decline in global smartphone shipments in 2026. With memory costs continuing to rise, brands reducing their midrange and entry-level models, ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127PD206/shipments-2027-2026-genai-sales.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-011",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Alpha Networks to ship 1.6T switches in small volumes in December",
+    "summary": "Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment mak",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "marvell-2026-11-28-012",
+    "date": "2026-11-28",
+    "companies": [
+      "marvell"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Salesforce, Marvell To Headline Earnings Next Week",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972629-salesforce-marvell-to-headline-earnings-next-week?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-013",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "TCW MetWest Sustainable Securitized Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972777-tcw-metwest-sustainable-securitized-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-014",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Voya Solution Portfolios (Target Date) Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972776-voya-solution-portfolios-target-date-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-015",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "BNY Mellon Global Equity Income Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972775-bny-mellon-global-equity-income-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-016",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "The Chefs' Warehouse: The Best K-Shaped Distributor Isn't Always The Best Stock",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972772-the-chefs-warehouse-the-best-k-shaped-distributor-isnt-always-the-best-stock?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-017",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Goldman Sachs Mid Cap Value Fund VIT Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972774-goldman-sachs-mid-cap-value-fund-vit-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-018",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Hartford International Growth Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972773-hartford-international-growth-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-019",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Toyota Motor: U.S. Sales Can Recover While China Profits Remain Under Pressure",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4972768-toyota-motor-us-sales-can-recover-while-china-profits-remain-under-pressure?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-020",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week, According to Alinea Analytics Estimates",
+    "summary": "A full week has passed since the launch of Grand Theft Auto VI, and Alinea Analytics is back with updated sales estimates, following their initial report on the massive debut weekend. According to dat",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/grand-theft-auto-vi-53-million-units-4-7-billion-first-week-alinea-analytics/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-11-28-021",
+    "date": "2026-11-28",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+    "summary": "The leaks around Intel Razor Lake are getting interesting as now a prominent leaker claims that one of the SKUs will feature a P-Core configuration with no E cores and will feature a good 120 MB of bL",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-022",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX’s One Million Data Center Satellites Got FCC Approval, But Plans To Park Unneeded Satellites Around The Sun Are On Hold",
+    "summary": "SpaceX's recent win at the Federal Communications Commission (FCC), which saw the regulator grant the firm approval to launch a million data center satellites in space, came with a caveat. As part of ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/spacexs-one-million-data-center-satellites-got-fcc-approval-but-plans-to-park-unneeded-satellites-around-the-sun-are-on-hold/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "asml-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -1012,6 +1426,48 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/smart-phone-market-to-fall-14-this-year-6-next-year-2026-11/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-054",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Penguin Revives Retired DDR4 for AI Servers",
+    "summary": "\n\t\t\t\t\t\t<p>Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands.</p>\n<p>The post <a href=\"https://www.eetimes.com/pengui",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-11-27-055",
+    "date": "2026-11-27",
+    "companies": [
+      "skhynix"
+    ],
+    "topics": [
+      "inventory",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK hynix Employees Have Accrued About $170,000 Each In Bonuses For The Third Quarter Alone, With Payouts Split Between Cash And Company Stock",
+    "summary": "Amidst the ongoing AI wave and booming memory chip prices, workers at memory chip giant SK hynix are set to receive massive bonuses once again. Details gathered by ChosunBiz show that in the third qua",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/sk-hynix-employees-have-accrued-about-170000-each-in-bonuses-through-the-third-quarter-with-payouts-split-between-cash-and-company-stock/",
         "type": "rss"
       }
     ]
