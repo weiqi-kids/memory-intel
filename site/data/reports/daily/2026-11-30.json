@@ -1,0 +1,334 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:07:58.188620Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intel-2026-11-30-039",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
+      "companies": [
+        "intel",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130VL207/nvidia-jensen-huang-chips-governance.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "intel-2026-11-30-028",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "DIGITIMES Insight: Nvidia deepens automotive AI push as cross-industry tech sharing and commercialization take center stage",
+      "companies": [
+        "intel",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130PD222/nvidia-automotive-autonomous-driving-data-center-training-digitimes.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "intel-2026-11-30-046",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut",
+      "companies": [
+        "intel",
+        "lenovo",
+        "ti"
+      ],
+      "related": {
+        "customers": [
+          "lenovo"
+        ],
+        "suppliers": [
+          "intel"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/lenovo-z990-motherboard-makes-appearance-online/"
+    },
+    {
+      "rank": 4,
+      "event_id": "intel-2026-11-30-023",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及產能"
+      ],
+      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
+      "companies": [
+        "intel",
+        "skhynix"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung-2026-11-30-037",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及產能"
+      ],
+      "title": "Samsung says AI SSD demand exceeds expectations",
+      "companies": [
+        "samsung",
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 37,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.17,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "shortage": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "intel",
+      "to": "nvidia",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 58,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 49,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 9
+      },
+      {
+        "id": "intel",
+        "count": 8
+      },
+      {
+        "id": "samsung",
+        "count": 7
+      },
+      {
+        "id": "google",
+        "count": 5
+      },
+      {
+        "id": "apple",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 37
+      },
+      {
+        "id": "capacity",
+        "count": 6
+      },
+      {
+        "id": "ddr5",
+        "count": 3
+      },
+      {
+        "id": "capex",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 290,
+    "dup_title": 68,
+    "too_old": 72,
+    "gate1_blocked": 64,
+    "gate2_blocked": 28,
+    "passed": 58,
+    "pass_rate": "26.1%",
+    "gate2_block_rate": "12.6%",
+    "gate2_samples": [
+      "2026.11.24Tokyo Electron Receives the 2026 TSMC Excellent Performance AwardTopicsProducts / Services",
+      "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+      "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "What this year’s Black Friday trends say about how people shop",
+      "We're rolling out a new model training control for Search Services History."
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 58 則事件，焦點為輝達、英特爾、三星相關動態：「Jensen Huang's comeback didn't close the case: Congress t...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's law...（半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "DIGITIMES Insight: Nvidia deepens automotive AI push as cross-industry tech s...",
+        "level": "red"
+      },
+      {
+        "text": "缺貨話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
