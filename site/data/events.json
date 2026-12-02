@@ -1,5 +1,1191 @@
 [
   {
+    "id": "nvidia-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIAâs Rev Lebaredian: Americaâs Factory Comeback Pairs Humans With Machines",
+    "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new o",
+    "sources": []
+  },
+  {
+    "id": "unknown-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US praises Singapore for blocking chip rerouting, seeks trusted AI data centers",
+    "summary": "US State Department Deputy Secretary for Economic Affairs Jacob Helberg said the US hopes Singapore will set a benchmark for trusted AI data centers, adding that Singapore's cooperation has impressed ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD202/singapore-data-center-chips-shipments-usa.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Aspeed secures OSAT capacity as BMC demand rises",
+    "summary": "Aspeed, a global leading supplier of baseboard management controller (BMC) chips for remote server management, said expanding AI applications will drive server shipments as data center demand grows. T",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD200/aspeed-bmc-capacity-testing-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%",
+    "summary": "Japan's NGK will invest approximately JPY206.5 billion (US$1.3 billion) to expand global production capacity for semiconductor manufacturing equipment components by approximately 70%, in response to g",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL212/manufacturing-production-capacity-demand-investment-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "ai_server",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: AI server boom to continue in 2027 despite US political risks",
+    "summary": "Global shipments of high-end AI servers are forecast to grow more than 30% year over year in 2027, but emerging political and regulatory risks in the US could slow demand growth in subsequent years, a",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD220/shipments-2027-ai-server-high-end-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bellwether Electronic builds NPI line for next-generation EBO optics",
+    "summary": "Bellwether Electronic, a supplier of connectors, cable harnesses, circuit board assemblies, metal injection molding (MIM) parts, and busbars, has seen profits rise in recent years in conjunction with ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD214/bellwether-optics-supplier-injection-molding-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-02-007",
+    "date": "2026-12-02",
+    "companies": [
+      "microsoft",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Adani says it will build an AI data center with Microsoft at Dholera",
+    "summary": "Adani Group chairman Gautam Adani has said the conglomerate is undertaking a new artificial intelligence (AI) data center project with Microsoft at Dholera in Gujarat, adding another site to the group",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL210/adani-microsoft-data-center-chairman-investment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-008",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Vietnam steers foreign chip investment toward design, packaging, data centers",
+    "summary": "Vietnam has spelled out where it wants the next wave of foreign semiconductor capital to go, directing investors toward chip design, advanced packaging, and the materials, data, and computing infrastr",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "google-2026-12-02-009",
+    "date": "2026-12-02",
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Google to assemble rack-scale AI systems in southern India state",
+    "summary": "Google will set up a facility in Visakhapatnam to assemble complete AI computing systems and add a nearby logistics hub, the Andhra Pradesh government and the company announced on December 1, 2026, ex",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL208/google-logistics-manufacturing-powertech-equipment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "apple-2026-12-02-010",
+    "date": "2026-12-02",
+    "companies": [
+      "apple"
+    ],
+    "topics": [
+      "dram_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: Memory costs to shrink smartphone shipments to 926 million, but Apple's foldable bucks slump",
+    "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD210/apple-foldable-smartphone-shipments-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-02-011",
+    "date": "2026-12-02",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: Huawei ships more homegrown server CPUs overseas",
+    "summary": "Huawei's homegrown server processors are making inroads into overseas markets, even as exports of its Ascend artificial intelligence (AI) accelerators remain limited.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261201VL224/huawei-shipments-digitimes-2025-software.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-02-012",
+    "date": "2026-12-02",
+    "companies": [
+      "tsmc",
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
+    "summary": "Nvidia set out its blueprint for American manufacturing at GTC Washington, D.C., on December 1 without its CEO. Jensen Huang spent the day on Capitol Hill, answering national-security questions from H",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL205/nvidia-foxconn-wistron-manufacturing-gtc.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-013",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Malaysia accepts US chip rules for American firms but rejects curbs on Chinese investors",
+    "summary": "Malaysia is drawing a line through Washington's tightened AI chip controls: it will police how US companies ship their chips, but will not let them decide which other countries' companies may invest a",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL207/chips-nvidia-ai-chip.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-014",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Warren Buffett dies at 96, leaves legacy of philanthropy and crisis leadership",
+    "summary": "Warren E. Buffett, the legendary investor, longtime leader of Berkshire Hathaway, and one of the most influential philanthropists in modern history, passed away peacefully at the age of 96. Berkshire ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL214/warren-buffett.html?chid=10",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-015",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Nvidia, partners target US$500 billion in US AI infrastructure production",
+    "summary": "Nvidia is expanding its US manufacturing footprint through a network of Taiwanese and international suppliers, with plans to produce up to US$500 billion worth of advanced AI infrastructure in the cou",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL211/nvidia-infrastructure-manufacturing-production-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dell-2026-12-02-016",
+    "date": "2026-12-02",
+    "companies": [
+      "dell"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "positive",
+    "title": "Dell: Strong Server Growth Outlook Ahead Supported By Neocloud And Enterprise Demand",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973802-dell-q3-strong-server-growth-outlook-ahead-supported-by-neocloud-and-enterprise-demand?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-017",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Allspring Small Company Value Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973818-allspring-small-company-value-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-018",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Hartford Municipal Short Duration Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973812-hartford-municipal-short-duration-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-019",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "nCino, Inc. (NCNO) Q3 2027 Earnings Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973751-ncino-inc-ncno-q3-2027-earnings-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-020",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Trip.com Group Limited (TCOM) Q3 2026 Earnings Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973783-trip-com-group-limited-tcom-q3-2026-earnings-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-2026-12-02-021",
+    "date": "2026-12-02",
+    "companies": [
+      "lenovo"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Top Ten (less 5) PC vendors in Q3",
+    "summary": "<p>Thanks to IDC for this one &#8211; the top five PC vendors in Q3: Company 3Q26 Shipments 3Q26 Market Share 3Q25 Shipments 3Q25 Market Share 3Q26/3Q25 Growth 1. Lenovo 14.9 [&#8230;]</p>\n<p>The post",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-less-5-pc-vendors-in-q3-2-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-001",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIAâs Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "summary": "Putting agents to work requires secure, trusted infrastructure â and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the companyâs vice ",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-002",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIAâs Ian Buck: Americaâs SI Factories Are Being Built at Home, and Headed to Orbit",
+    "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIAâs Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigne",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-003",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.Â NVIDIA Aerial Sense, a new open source portfolio announced today, extracts infor",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-004",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-005",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI â and a focus on safety engineered into every layer â helping these machines take on demanding work and ",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-006",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Americaâs Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.Â In addition, NVIDIA is working with industrial software partners to help reinve",
+    "sources": []
+  },
+  {
+    "id": "microsoft-2026-12-01-007",
+    "date": "2026-12-01",
+    "companies": [
+      "microsoft",
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-008",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+    "summary": "Cerebras and NVIDIA today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebrasâ ultrafast Wafer Scale Engine to ac",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-009",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+    "summary": "NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quant",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-010",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+    "summary": "NVIDIA today announced new open models and tools to advance U.S. technology leadership across virtually every domain, including enterprise platforms, financial services, robotics, autonomous vehicles ",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-011",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+    "summary": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers.",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-012",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+    "summary": "NVIDIA today announced it is working with supply chain partners to expand U.S. production of computing systems and components, creating new manufacturing jobs.",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-01-013",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
+    "summary": "NVIDIA today announced NVIDIA infrastructure and software that accelerate the tools agents use to get work done and give organizations greater control and stronger governance over how AI agents operat",
+    "sources": []
+  },
+  {
+    "id": "marvell-2026-12-01-014",
+    "date": "2026-12-01",
+    "companies": [
+      "marvell"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
+    "summary": "",
+    "sources": []
+  },
+  {
+    "id": "supermicro-2026-12-01-015",
+    "date": "2026-12-01",
+    "companies": [
+      "supermicro"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Supermicro Launches 1U All-Flash DBox Built to Run the VAST AI OS, Delivering Nearly 3PB of High-Performance Storage for Large-Scale AI and Enterprise Workloads",
+    "summary": "",
+    "sources": []
+  },
+  {
+    "id": "supermicro-2026-12-01-016",
+    "date": "2026-12-01",
+    "companies": [
+      "supermicro"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Supermicro's DCBBS Architecture Unifies Data Center Infrastructure and Operations with AI-Driven Software and Service Solutions",
+    "summary": "",
+    "sources": []
+  },
+  {
+    "id": "google-2026-12-01-017",
+    "date": "2026-12-01",
+    "companies": [
+      "google"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Build your audience and measure performance with new Search updates",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Ecosystem_1125.max-600x600.format-webp.webp\">New Google Search updates and insights to help creators, brands, and publish",
+    "sources": []
+  },
+  {
+    "id": "unknown-2026-12-01-018",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "hbm",
+      "ddr5",
+      "advanced_packaging",
+      "euv",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+    "summary": "<p>Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-019",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
+    "summary": "\n\t\t\t\t\t\t<p>AI&#8217;s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional s",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-020",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+    "summary": "\n\t\t\t\t\t\t<p>QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it.</p>\n<p>The post <a href=\"https://www.eetimes.c",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-021",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Canada Tackles Lab-to-Fab Skills Gap",
+    "summary": "\n\t\t\t\t\t\t<p>Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving.</p>\n<p>The post <a href=\"https://www.",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-01-022",
+    "date": "2026-12-01",
+    "companies": [
+      "amd"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
+    "summary": "\n                             AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors. \n                                                     ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-023",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+    "summary": "\n                             The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world. \n            ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-024",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia",
+      "intel"
+    ],
+    "topics": [
+      "ddr5"
+    ],
+    "impact": "neutral",
+    "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
+    "summary": "\n                             Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SS",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-025",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia",
+      "intel"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+    "summary": "\n                             The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-026",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
+    "summary": "\n                             A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design. \n                                                             ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-027",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Columbia Cornerstone Equity Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973808-columbia-cornerstone-equity-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-028",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ooma, Inc. (OOMA) Q3 2027 Earnings Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973756-ooma-inc-ooma-q3-2027-earnings-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-01-029",
+    "date": "2026-12-01",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "QUALCOMM Incorporated (QCOM) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973796-qualcomm-incorporated-qcom-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-01-030",
+    "date": "2026-12-01",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "AMD Expands AM5 Lineup By Introducing New Ryzen 8000 And Ryzen PRO 8000 Processors With Built-in NPU, Featuring Up To 16 TOPS Of AI Power",
+    "summary": "The AM5 platform got another stack of new processors in the Ryzen 8000 and Ryzen PRO families, and some of them carry a built-in NPU. AMD Releases New AM5 Processors by Launching New Zen 4-Based Proce",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amd-expands-am5-lineup-by-introducing-new-ryzen-8000-and-ryzen-pro-8000-processors/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-01-031",
+    "date": "2026-12-01",
+    "companies": [
+      "micron",
+      "amd",
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Micron’s 1γ DDR5 Modules Now Sampling, Enable 64 GB CUDIMM & CSODIMM Memory With Up To 9200 MT/s Speeds & 20% Less Power",
+    "summary": "Micron has started sampling its 1γ DDR5 memory modules for AI PCs, featuring 64 GB capacity and up to 9200 MT/s speeds. Micron Gives Client PCs A Taste of Its 1γ DDR5 Memory, Featuring Faster Speeds &",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/microns-1%ce%b3-ddr5-modules-sampling-64-gb-cudimm-csodimm-memory-9200-mtps/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-01-032",
+    "date": "2026-12-01",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel Posts Its First Official Core Ultra Series 4 Teaser On X, Saying The Nova Lake-S Chips Are Arriving Soon",
+    "summary": "Intel has officially announced that it's bringing the next-gen Core Ultra series soon, which we all know is the Nova Lake-S. Intel Hints at Nova Lake-S Unveil by Posting a Teaser on X; CPU Family to b",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/intel-posts-its-first-official-core-ultra-series-4-teaser-on-x/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-033",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Elon Musk Teases SpaceX And NVIDIA’s Kyber Galaxy Space Supercomputer; “Performance Is Significantly Higher” Than A Standard Vera Rubin Rack",
+    "summary": "SpaceX CEO Elon Musk is stoking anticipation around the newly unveiled Kyber Galaxy orbital supercomputer, claiming the space-qualified computing platform developed alongside NVIDIA delivers “signific",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/elon-musk-teases-spacex-nvidia-kyber-galaxy-space-supercomputer-performance-vera-rubin-rack/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-034",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI-Assisted Open-Source NVIDIA Driver Aims To Strip Away GPU Software Restrictions, Boosts Tesla V100 Memory Bandwidth By Nearly 27%",
+    "summary": "An ambitious new open-source project is taking aim at NVIDIA's software-enforced GPU restrictions. Dubbed nvdriver, the AI-assisted, reverse-engineered Linux kernel driver promises to unlock previousl",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-01-035",
+    "date": "2026-12-01",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "inventory",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel Is Reportedly Refreshing Its Boxed Coolers For Nova Lake-S With Two Taller Designs As Spotted In The Leaked Image",
+    "summary": "Intel will reportedly ship a new set of stock coolers for the upcoming Nova Lake-S desktop processors and here is what changed. Intel Prepares Refreshed Boxed CPU Coolers for Nova Lake-S Processors: L",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-036",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elon Musk Says SpaceX’s $24 Billion Starbase Compute Site Could Generate Up To 10 Gigawatts In Total Power Generation",
+    "summary": "Elon Musk believes that SpaceX's Starbase compute data center could generate as much as 10 gigawatts of power. SpaceX's Starbase site in Texas is at the center of the firm's Starship test operations, ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/elon-musk-says-spacexs-24-billion-starbase-compute-site-could-generate-up-to-10-gigawatts-in-total-power-generation/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-037",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "NAND Revenue Explodes 23% As AI Demand Pushes Prices Higher While The Consumer Segment Suffers From Sky-High Prices",
+    "summary": "The latest NAND market data records a staggering jump in revenue for vendors as consumer SSD buyers suffer from insanely high prices. NAND Shipments Only Grew 6% in Q3 2026, While the Average Selling ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nand-revenue-explodes-23-as-ai-demand-pushes-prices-higher/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-01-038",
+    "date": "2026-12-01",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Samsung To Supply Its QD-OLED Panels To EIZO, A Japanese Monitor Brand For Its New ColorEdge CG3200X Monitor",
+    "summary": "The leading OLED manufacturer is set to supply its QD-OLED technology to a popular Japanese monitor maker for an upcoming monitor. Samsung Announces 31.5-inch QD-OLED Supply to EIZO for ColorEdge CG32",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/samsung-to-supply-its-qd-oled-panels-to-eizo/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-039",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIA’s Radiation-Hardened Kyber Space Platform Packs A Vera Rubin NVL72 Into One-Third The Space Of Its Terrestrial Counterpart For SpaceX’s Satellites",
+    "summary": "Chip designer NVIDIA Corporation has announced a space-based artificial intelligence platform based on its Vera Rubin hardware. The launch comes in partnership with SpaceX, whose plans to launch a mil",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nvidias-radiation-hardened-kyber-space-platform-packs-a-vera-rubin-nvl72-into-one-third-the-space-of-its-terrestrial-counterpart-for-spacexs-satellites/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-040",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NVIDIA Unveils Nemotron 4 Super Open Model With 5x Faster Token Generation; Company VP Says These Are “Essential To American Leadership”",
+    "summary": "Jensen Huang is back as NVIDIA’s head honcho, and that only means that the Chief Executive’s crusade to release new open-source AI models will be kept alive. The GPU manufacturer announced a lineup of",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-041",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Internal Records Reveal $13.3 Billion In NVIDIA Blackwell AI GPU Deals Across 110 Approvals, Linking Alibaba Subsidiary To Blacklisted Firm Megaspeed",
+    "summary": "Megaspeed is once more at the center of an escalating chip-smuggling controversy, with the latest report claiming that $13.3 billion in contract revenue was generated through the sales of restricted N",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/internal-records-13-3-billion-nvidia-ai-gpu-deals-megaspeed-alibaba/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-01-042",
+    "date": "2026-12-01",
+    "companies": [
+      "amd",
+      "nvidia"
+    ],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Nintendo Switch 2 Doesn’t Support DLSS Frame Generation, Yet New NVIDIA Patent For Motion-Gap Fix Could Change That for Future Hardware",
+    "summary": "While the Nintendo Switch 2 supports NVIDIA DLSS Super Resolution, including a lightweight preset that works best with the system's specifications, the new-generation Nintendo system doesn't support F",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nintendo-switch-2-dlss-frame-generation-nvidia-patent-motion-gap-fix/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "aws-2026-12-01-043",
+    "date": "2026-12-01",
+    "companies": [
+      "aws"
+    ],
+    "topics": [
+      "hbm",
+      "ai_server"
+    ],
+    "impact": "neutral",
+    "title": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
+    "summary": " AWS boss promises faster Trainium4, HBM-less accelerators to challenge Groq, Cerebras ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-01-044",
+    "date": "2026-12-01",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia signs on to Elon Musk’s space datacenter pipe dream",
+    "summary": " Getting GPUs into orbit may be the easy part ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arm-2026-12-01-045",
+    "date": "2026-12-01",
+    "companies": [
+      "arm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
+    "summary": "<p>Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of  CPU technology [&#8230;]</p>\n<p>The p",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-046",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Anglia signs Zynalog Semiconductor",
+    "summary": "<p>Anglia Components has signed a pan-European franchise agreement with Zynalog Semiconductor, the mixed-signal IC specialist. “Our customers are sick and tired of being dictated to by the large playe",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nvidia-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -1072,6 +2258,46 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/q2new-energy-ev-units-grow-7-6-yoy-2026-11/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-11-30-059",
+    "date": "2026-11-30",
+    "companies": [
+      "skhynix"
+    ],
+    "topics": [
+      "hbm",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "summary": "<p>Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatc",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-060",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "euv"
+    ],
+    "impact": "positive",
+    "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+    "summary": "<p>Researchers at the University of Hyogo&#8216;s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
         "type": "rss"
       }
     ]
