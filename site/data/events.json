@@ -1,5 +1,678 @@
 [
   {
+    "id": "unknown-2026-12-03-001",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Securing Ethernet All The Way To The Automotive Edge",
+    "summary": "<p>Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.</p>\n<p>The post <a href=\"https://semiengineering.com/securing-ethernet-all",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-002",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+    "summary": "<p>A rich set of building blocks for specialized components for high-performance computing and AI applications.</p>\n<p>The post <a href=\"https://semiengineering.com/building-a-stronger-foundation-for-",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-003",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Data Center Power Systems Become A Cybersecurity Battleground",
+    "summary": "<p>Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.</p>\n<p>The post <a href=\"https://semiengineering.com/da",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-004",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+    "summary": "<p>A flexible verification framework that accommodates different levels of UCIe.mem integration.</p>\n<p>The post <a href=\"https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiple",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-005",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Are Automobiles Physical AI?",
+    "summary": "<p>Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety.</p>\n<p>The post <a href=\"https://semieng",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/are-automobiles-physical-ai/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-006",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "shortage",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+    "summary": "<p>Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications.</p>\n<p>The post <a href=\"https://semienginee",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-03-007",
+    "date": "2026-12-03",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US AI chip curbs push Tencent, Alibaba to redirect compute budgets toward domestic sourcing",
+    "summary": "Tencent, Alibaba, and ByteDance are reportedly reallocating budgets away from Nvidia chip procurement and leasing toward domestic AI silicon after the US Bureau of Industry and Security (BIS) began re",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD238/tencent-alibaba-bytedance-ai-chip-nvidia.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-03-008",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "ai_memory",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung looks to NAND to cut AI memory costs",
+    "summary": "Samsung Electronics plans to begin sampling its high-performance zNAND-O flash memory in 2028, initially targeting AI workstations. The aim is to reduce the cost of running large AI models locally by ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD210/samsung-nand-flash-dram-design.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Qualcomm faces supply limits in US$5 billion data center push",
+    "summary": "Qualcomm is facing stronger demand for its data center chips than it can supply, with Amazon expected to account for most of the company's US$5 billion data center revenue target for fiscal 2027.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL230/qualcomm-data-center-demand-revenue-chips.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [
+      "micron",
+      "samsung",
+      "skhynix"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
+    "summary": "Samsung Electronics, SK Hynix and Micron Technology are using strong AI demand to secure multiyear supply agreements with price protections and customer financial commitments, seeking to reduce the ea",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Qualcomm bets on Japan's robot makers to shape its next physical AI chips",
+    "summary": "Qualcomm has launched the Qualcomm Japan Robotics Center (QJRC), holding an opening event in Japan on December 1. The centre will bring together Qualcomm's low-power chips, edge AI and robotics softwa",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD234/qualcomm-chips-robot-software-industrial.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
+    "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 202",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "marvell-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [
+      "marvell"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+    "summary": "During its earnings call for the third quarter of fiscal 2027, which covered the period through late October, Marvell Technology declared that \"there is no longer a market for dedicated UALink switche",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
+    "summary": "Ayar Labs and MediaTek have taped out multiple optical engines developed on Taiwan Semiconductor Manufacturing Co.'s (TSMC) COUPE platform, a key step toward sampling their first chips to customers fo",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-015",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
+    "summary": "On-site power generation has become a key infrastructure component for AI data centers, helping operators avoid grid-connection bottlenecks and accelerate construction. With gas turbines in short supp",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Commentary: What Buffett's 17-year bet on BYD teaches Asian manufacturing",
+    "summary": "Following the passing of American investment icon Warren Buffett at age 96, tributes poured in from across Asia's business and investment communities. Among Chinese enterprises, few felt the loss more",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL224/byd-investment-manufacturing-business-asia.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-03-017",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung",
+      "ymtc"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung's NAND monetization outpaces YMTC by 1.4x as high-end SSDs widen revenue gap",
+    "summary": "A clear divergence between shipment volume and revenue performance has emerged in the global NAND flash market. In the third quarter of 2026, Yangtze Memory Technologies Corp. (YMTC) ranked third worl",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD235/revenue-ymtc-samsung-nand-high-end.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "meta-2026-12-03-018",
+    "date": "2026-12-03",
+    "companies": [
+      "meta",
+      "google"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Meta reportedly eyes TPU lease worth billions of dollars from Crux AI",
+    "summary": "Meta is reportedly negotiating a chip lease with AI infrastructure provider Crux AI in a deal that could be worth tens of billions of dollars. Meta and Google Cloud are also close to finalizing anothe",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD226/meta-google-tpu-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-03-019",
+    "date": "2026-12-03",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Commerce Secretary Lutnick to face Congress over Nvidia chip export controls",
+    "summary": "The Senate Banking Committee said December 2 that Commerce Secretary Howard Lutnick will face senators in a closed-door questioning session on December 17 over Nvidia-related issues, with a transcript",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: FOPLP to remain undersupplied in 2030 as TGV becomes key to scaling AI chips",
+    "summary": "As AI chip sizes continue to grow, fan-out panel-level packaging (FOPLP), which uses square panels instead of round wafers, has become a key focus of competition across the industry. Jason Yang, a sen",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD213/foplp-tgv-chips-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-03-021",
+    "date": "2026-12-03",
+    "companies": [
+      "nvidia",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
+    "summary": "As lawmakers question Jensen Huang over his ties to a suspected Chinese intelligence asset and the Commerce Department tightens rules on where advanced chips may go, Nvidia has told its server partner",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-022",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sandisk sees data centers taking 60% of NAND market",
+    "summary": "Data centers could account for 60% of the global NAND flash market within one to two years, up from about half today, as demand for AI inference grows and cloud providers commit to multiyear supply ag",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL214/nand-market-nand-flash-demand-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-023",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "BlackRock New Jersey Municipal Bond Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974355-blackrock-new-jersey-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "The Descartes Systems Group Inc. (DSG:CA) Q3 2027 Earnings Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974262-the-descartes-systems-group-inc-dsg-ca-q3-2027-earnings-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Gabelli Growth Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974351-gabelli-growth-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-026",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Blackstone: Breakout Dividend Signal On Raise For Amazon Datacenters",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974348-blackstone-breakout-dividend-signal-on-raise-for-amazon-datacenters?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-027",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Future plc 2026 Q4 - Results - Earnings Call Presentation",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974363-future-plc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-028",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Evertz Technologies Limited (ET:CA) Q2 2027 Earnings Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974359-evertz-technologies-limited-et-ca-q2-2027-earnings-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-029",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ambu A/S (AMBBY) Shareholder/Analyst Call Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974089-ambu-a-s-ambby-shareholder-analyst-call-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-030",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tower Semiconductor: Record Growth, But The Price Already Pays For 2028",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974340-tower-semiconductor-stock-record-growth-but-price-already-pays-for-2028?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-031",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "shortage",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global Manufacturing On Course For Best Year Since 2021 Despite Supply Constraints, But Shortages Hint At Persistent Pricing Power",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974346-global-manufacturing-on-course-for-best-year-since-2021-despite-supply-constraints-shortages-hint-persistent-pricing-power?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-032",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "John Hancock Multimanager 2020 Lifetime Portfolio Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974334-john-hancock-multimanager-2020-lifetime-portfolio-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-03-033",
+    "date": "2026-12-03",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capex",
+      "euv",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Terafab hitch sends Tesla to Intel for foundry talks",
+    "summary": "<p>A delay to the installation of an EUV lithography tool at the Terafab prototype production line in Austin has prompted Tesla to hold talks with Intel about contingency plans for [&#8230;]</p>\n<p>Th",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-03-034",
+    "date": "2026-12-03",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cerebras and Nvidia hook up to accelerate agents with disaggregated inference",
+    "summary": "<p>Cerebras, the waferscale specialist, and Nvidia have announced a multi-year strategic collaboration to bring Nvidia accelerated computing and Dynamo inference software together with Cerebras’ Wafer",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/cerebras-and-nvidia-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-035",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Q3 NAND: bit shipments up 14% y-o-y, revenues 400%",
+    "summary": "<p>Q3 NAND bit shipments grew 6% q-o-q and 14% y-o-y, says Counterpoint Research, while Q3 NAND revenue grew around 23% q-o-q and 400% y-o-y. Almost all of the revenue gain [&#8230;]</p>\n<p>The post <",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/q3-nand-bits-up-14-yoy-while-revenue-up-400-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nvidia-2026-12-02-001",
     "date": "2026-12-02",
     "companies": [
@@ -396,6 +1069,509 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-less-5-pc-vendors-in-q3-2-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-022",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "âWhat Matters Is Doing Itâ: US Department of Energyâs DarÃ­o Gil and NVIDIAâs Ian Buck on Genesis Missionâs First Year",
+    "summary": "In just one year, the U.S. Department of Energy (DOE)âs Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. DarÃ­o Gil, under secre",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-02-023",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+    "summary": "Safety and capability arenât a trade-off.Â NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining âAdvancing Safety and Security in the Age of Agents,â a p",
+    "sources": []
+  },
+  {
+    "id": "google-2026-12-02-024",
+    "date": "2026-12-02",
+    "companies": [
+      "google"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-600x600.format-webp.webp\">Google is investing $17 billion in a new Georgia data center campus. See how this proje",
+    "sources": []
+  },
+  {
+    "id": "unknown-2026-12-02-025",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Prepared For The Quantum Age",
+    "summary": "<p>The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy cons",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/prepared-for-the-quantum-age/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-026",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
+    "summary": "\n\t\t\t\t\t\t<p>Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses.</p>\n<p>The post <a href=\"https://www.eetimes.com/southchi",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-027",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "shortage"
+    ],
+    "impact": "neutral",
+    "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
+    "summary": "\n\t\t\t\t\t\t<p>See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure.</p>\n<p>The post <a href=\"https://www.eetimes.com/ho",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "aws-2026-12-02-028",
+    "date": "2026-12-02",
+    "companies": [
+      "aws"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+    "summary": "\n\t\t\t\t\t\t<p>Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS.</p>\n<p>The post <a href=\"https://www",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-029",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+    "summary": "\n\t\t\t\t\t\t<p>SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics.</p>\n<p>The post <a href=\"https://www.eetimes.com/analog-ic-company-sg-m",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-030",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+    "summary": "\n\t\t\t\t\t\t<p>Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform.</p>\n<p>The post <a href=\"https://www.eetimes.com/how-nordic-semiconduct",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-031",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+    "summary": "\n\t\t\t\t\t\t<p>Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview.</p>\n<p>The post <a href=\"https://www.eetimes.",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-02-032",
+    "date": "2026-12-02",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
+    "summary": "\n                             A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control. \n                                       ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-02-033",
+    "date": "2026-12-02",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
+    "summary": "\n                             AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers. \n                          ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-034",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+    "summary": "\n                             Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer. \n       ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-035",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+    "summary": "\n                             The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company. \n        ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-036",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
+    "summary": "\n                             Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair. Huang said in a",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-037",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+    "summary": "\n                             Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded. \n                                   ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-02-038",
+    "date": "2026-12-02",
+    "companies": [
+      "amd"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler",
+    "summary": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers. Despite Rockstar Games already using AMD FSR 4 in the ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-02-039",
+    "date": "2026-12-02",
+    "companies": [
+      "microsoft",
+      "arm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Undead Labs Takes State of Decay 3 to Secret Mode After Leaving Xbox, With PC Early Access on March 2, 2027",
+    "summary": "Undead Labs has announced today that, following its return to independence from Xbox, State of Decay 3 will launch in early access on March 2, 2027 (for Steam and Microsoft Store on PC; console versio",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asml-2026-12-02-040",
+    "date": "2026-12-02",
+    "companies": [
+      "asml",
+      "intel",
+      "cadence"
+    ],
+    "topics": [
+      "capex",
+      "euv",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby",
+    "summary": "Elon Musk's lofty ambitions for Terafab just became grander still. The chip-focused joint venture between Tesla and SpaceX is eyeing a massive ~$40 billion order for ASML's EUV lithography machines an",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-02-041",
+    "date": "2026-12-02",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AMD Zen 6 Reportedly Brings A Separate Voltage Curve For Each Chiplet, And A Dedicated PBO Limit For The NPU",
+    "summary": "Unlike the existing Ryzen families, the upcoming Zen 6-based CPUs will have dedicated voltage curves for each chiplet, and up to five curves are expected with dual-CCD CPUs. AMD is Reportedly Bringing",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-02-042",
+    "date": "2026-12-02",
+    "companies": [
+      "amd",
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AMD Zen 6-Based Desktop CPUs Can Reportedly Hit 6.0+ GHz, Claims Prominent Leaker",
+    "summary": "The Ryzen processors could soon break the 6.0 GHz barrier with the Zen 6 desktop CPUs, thanks to TSMC's N2X process. AMD Olympic Ridge aka Zen 6 Desktop Chips Could Reach Over 6.0 GHz; Leaker Says AMD",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-02-043",
+    "date": "2026-12-02",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Palantir CEO Calls Europe’s Tech Decision-Makers “Half-Idiots,” Claims The Continent Has No Viable Alternative To Its AI Technology",
+    "summary": "Palantir Technologies (NASDAQ: PLTR) CEO Alex Karp has launched a scathing attack on Europe's technological leadership, arguing that the continent has no viable alternative to his company's AI-powered",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/palantir-ceo-calls-europes-tech-decision-makers-half-idiots-claims-the-continent-has-no-viable-alternative-to-its-ai-technology/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-02-044",
+    "date": "2026-12-02",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Microsoft DirectStorage 1.4 Officially Launches, Promising Smaller PC Games With Up To 50% Smaller Compressed Texture Assets",
+    "summary": "With AAA PC games increasingly demanding hundreds of gigabytes of precious SSD storage, Microsoft is looking to tackle the problem at its source. The company has officially released DirectStorage 1.4 ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-045",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DeepSeek Speeds Up Huawei’s Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell’s Hourly Revenue With Only 17% Of Its FLOPS",
+    "summary": "DeepSeek is on a mission to break NVIDIA's hold over China for good, and it has clearly settled on Huawei as its preferred vehicle to pull it off. As a case in point, the Chinese AI lab has just optim",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-02-046",
+    "date": "2026-12-02",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network",
+    "summary": "Grand Theft Auto VI launched on November 19 on PlayStation 5 and Xbox Series X&#124;S, but PC&#160;players still have to wait, as&#160;Rockstar Games&#160;and&#160;Take-Two Interactive&#160;have yet t",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-047",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Monster Hunter Wilds’ Washed-Out Look That Sent PC Players to Mods Is Finally Getting Fixed for the Ascendance Expansion in 2027",
+    "summary": "Monster Hunter Wilds launched with a few issues last year on PC, PlayStation 5, and Xbox Series X&#124;S, but CAPCOM has done an outstanding job fixing the biggest of them, including performance and g",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/monster-hunter-wilds-washed-out-look-pc-mods-fixed-ascendance/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-048",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Rapidtek completes $9.1m capital increase to boost RF testing development",
+    "summary": "<p>Rapidtek, the Taiwanese RF testing and wireless comms specialist, has completed a $9.1 million (NT$300 million) capital increase. It says it will expand its business overseas and its manufacturing ",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/",
         "type": "rss"
       }
     ]
