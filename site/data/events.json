@@ -1,5 +1,397 @@
 [
   {
+    "id": "hp-2026-12-05-001",
+    "date": "2026-12-05",
+    "companies": [
+      "hp"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+    "summary": "\n                             The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience. \n                    ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-002",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+    "summary": "\n                             The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discha",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-05-003",
+    "date": "2026-12-05",
+    "companies": [
+      "micron"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+    "summary": "\n                             Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs. \n                                            ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-004",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+    "summary": "\n                             Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather. \n                   ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-005",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia",
+      "asml",
+      "tsmc"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
+    "summary": "A senior US lawmaker told Nvidia CEO Jensen Huang that the company's push to sell H200 chips to China has given allies grounds to resist aligning their export controls with Washington's, as Congress s",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-006",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
+    "summary": "Advanced crystal materials, including quantum materials, single-crystal synthesis, epitaxial growth and advanced device fabrication, are among Taiwan's basic science fields that have received relative",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-007",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia",
+      "tsmc"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TSMC's Arizona release keeps Jensen Huang close, even as he stays away",
+    "summary": "TSMC's press release for its fifth Arizona fab groundbreaking named a who's who of the chip supply chain, and it made room for Nvidia's Jensen Huang. He was quoted alongside TSMC's other major custome",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-008",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'",
+    "summary": "Nvidia has delayed its quarterly report after identifying material weaknesses in its internal controls linked to an ongoing board investigation of CEO Jensen Huang. The company also said it is re-eval",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-05-009",
+    "date": "2026-12-05",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+    "summary": "US President Donald Trump used TSMC's Arizona groundbreaking on December 4 to praise chairman C.C. Wei and call the project the largest industrial investment in US history. Notably, he did not repeat ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL201.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-010",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-011",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "2027 S&P 500 Outlook: We've Been Spoiled",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974947-2027-s-and-p-500-outlook-weve-been-spoiled?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-012",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "5 Relatively Secure And Cheap Dividend Stocks, Yields Up To 8% (December 2026)",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4973977-5-relatively-secure-and-cheap-dividend-stocks-yields-up-to-8-percent-december-2026?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-05-013",
+    "date": "2026-12-05",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night",
+    "summary": "To say that AI datacenters have turned out to be an encumbrance for residents is a gross understatement, but people living around Vineland, New Jersey, have reached the end of their patience as they h",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-014",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia",
+      "tsmc",
+      "cadence"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub",
+    "summary": "Jensen Huang and NVIDIA appear to have lost their aura, claims the venture capitalist Chamath Palihapitiya. And the industry appears to be no longer building around NVIDIA's product launch cadence, as",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/you-cant-unlose-your-virginity-chamath-palihapitiya-says-jensen-huangs-peak-era-wont-come-back-as-tsmcs-c-c-wei-issues-nvidia-a-snub/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-05-015",
+    "date": "2026-12-05",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "capacity",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "V-Color 128GB DDR5 OC RDIMM Modules Hit 8000 MT/s On GIGABYTE’s WRX90 AI TOP Board For Threadripper PRO Workstations",
+    "summary": "V-Color debuts high capacity workstation memory, featuring dedicated GBS lighting control software with three signature presets. V-Color's New DDR5 OC RDIMM GBS Memory Features Up To 128 GB Capacity P",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-05-016",
+    "date": "2026-12-05",
+    "companies": [
+      "intel",
+      "google"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+    "summary": "Newer and improved iterations of Google’s Gemini 4 are starting to get noticed by notable names in the gaming industry. Epic Games founder and CEO Tim Sweeney has praised Gemini Neon, calling the mode",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-017",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Nintendo Stays Quiet on Zelda: Ocarina of Time Remake Expansion Plans, but a Fan-Made DLC Already Makes Sheik and Zelda Playable",
+    "summary": "The Legend of Zelda: Ocarina of Time remake was only released last month, yet all those who have completed this stunning reimagining of one of the best games of all time are wondering what's next for ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-018",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "capacity",
+      "ai_server",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin",
+    "summary": "As AI firms like DeepSeek are now laser-focused on acquiring Huawei’s AI accelerators for the expansion of their facilities, the technology giant has also obtained motivation to develop significantly ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/huawei-ascend-960dt-980-roadmap-q1-2027-outpace-nvidia-rubin/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-019",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+    "summary": " Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-020",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "capex"
+    ],
+    "impact": "neutral",
+    "title": "Can you wash electronics?",
+    "summary": "<p>Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the [&#8230;]<",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "intel-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [
@@ -945,6 +1337,266 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/sipearl-and-axelera-launch-server-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-04-050",
+    "date": "2026-12-04",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel’s Nova Lake processors will not require new CPU cooler",
+    "summary": "\n                             Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake. \n        ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kioxia-2026-12-04-051",
+    "date": "2026-12-04",
+    "companies": [
+      "kioxia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
+    "summary": "\n                             The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s. \n                         ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-04-052",
+    "date": "2026-12-04",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Trump, tech giants turn out for TSMC's Arizona expansion",
+    "summary": "America's biggest chip designers showed up in force Friday (Dec. 4) as TSMC kicked off the next phase of its Arizona expansion. President Donald Trump was there too, giving the ceremony a clear messag",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-053",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: The edge AI chip race is becoming a fight over who owns the system",
+    "summary": "For semiconductor suppliers pursuing opportunities beyond the data center, developing a more powerful AI processor may no longer be enough. The emerging battleground is increasingly the system through",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-04-054",
+    "date": "2026-12-04",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
+    "summary": "JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-055",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "neutral",
+    "title": "SiPearl, Axelera AI unveil European-designed AI server",
+    "summary": "France's SiPearl and Eindhoven-based Axelera AI have launched what they describe as Europe's first sovereign AI-dedicated server. It pairs SiPearl's Rhea1 CPU with Axelera's Europa accelerator, and th",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204VL240/axelera-france-europe-cpu-partnership.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-056",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency",
+    "summary": "As AI data center power consumption continues to rise, the industry's focus on controlling energy use has expanded from chips and signals to power delivery. JJ Chen, an analyst at <em>DIGITIMES,</em> ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD242/data-center-sic-gan-2027-efficiency.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-057",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion",
+    "summary": "Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside risi",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-04-058",
+    "date": "2026-12-04",
+    "companies": [
+      "intel",
+      "skhynix"
+    ],
+    "topics": [
+      "hbm",
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK Hynix faces hurdles in bringing HBF to market",
+    "summary": "SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, writ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-04-059",
+    "date": "2026-12-04",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Tech Forum 2027: AI-centered supply chain restructuring makes choosing the right side decisive",
+    "summary": "DIGITIMES Intelligence Deputy Director Jason Tsai said at DIGITIMES' technology trends forum on December 1 that demand for AI markets and infrastructure will continue to heat up in 2027, while profit ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD233/digitimes-2027-supply-chain-market-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-04-060",
+    "date": "2026-12-04",
+    "companies": [
+      "nvidia",
+      "skhynix",
+      "samsung",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+    "summary": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electroni",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-04-061",
+    "date": "2026-12-04",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US",
+    "summary": "The Taiwan Semiconductor Manufacturing Company (TSMC)'s CEO C.C. Wei joked that every time he meets with President Donald Trump, he has to add another $100 billion to his investment plans in the US. W",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-04-062",
+    "date": "2026-12-04",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+    "summary": "The Taiwan Semiconductor Manufacturing Company (TSMC) has managed to reduce its development timeline for the next-generation 1-nanometer chip manufacturing process technology by six months, says a new",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
         "type": "rss"
       }
     ]
