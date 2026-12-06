@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-06",
+  "date_range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generated_at": "2026-12-06T16:58:37.252970Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "intel-2026-11-30-039",
+      "date": "2026-11-30",
+      "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
+      "importance_score": 1.0
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "nvidia",
+      "company_b": "tsmc",
+      "co_mention_count": 4,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "intel",
+      "company_b": "skhynix",
+      "co_mention_count": 3,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 124,
+      "last_week": 177,
+      "week_over_week_change": "-30%",
+      "sentiment_this_week": 0.05
+    },
+    "capacity": {
+      "this_week": 26,
+      "last_week": 29,
+      "week_over_week_change": "-10%",
+      "sentiment_this_week": 0.1
+    },
+    "ddr5": {
+      "this_week": 6,
+      "last_week": 6,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.17
+    },
+    "capex": {
+      "this_week": 14,
+      "last_week": 23,
+      "week_over_week_change": "-39%",
+      "sentiment_this_week": 0.11
+    },
+    "ai_server": {
+      "this_week": 8,
+      "last_week": 10,
+      "week_over_week_change": "-20%",
+      "sentiment_this_week": 0.06
+    },
+    "hbm": {
+      "this_week": 1,
+      "last_week": 10,
+      "week_over_week_change": "-90%",
+      "sentiment_this_week": 0.0
+    },
+    "shortage": {
+      "this_week": 5,
+      "last_week": 10,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    },
+    "earnings": {
+      "this_week": 30,
+      "last_week": 71,
+      "week_over_week_change": "-58%",
+      "sentiment_this_week": 0.02
+    },
+    "inventory": {
+      "this_week": 10,
+      "last_week": 13,
+      "week_over_week_change": "-23%",
+      "sentiment_this_week": 0.0
+    },
+    "guidance": {
+      "this_week": 5,
+      "last_week": 13,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.1
+    },
+    "advanced_packaging": {
+      "this_week": 3,
+      "last_week": 2,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.0
+    },
+    "dram_price": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    },
+    "ai_memory": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "euv": {
+      "this_week": 1,
+      "last_week": 3,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": -0.5
+    }
+  },
+  "company_7d_summary": {
+    "nvidia": {
+      "event_count": 30,
+      "sentiment_avg": 0.02,
+      "rank": 1
+    },
+    "apple": {
+      "event_count": 6,
+      "sentiment_avg": 0.08,
+      "rank": 6
+    },
+    "google": {
+      "event_count": 8,
+      "sentiment_avg": 0.06,
+      "rank": 5
+    },
+    "intel": {
+      "event_count": 22,
+      "sentiment_avg": 0.08,
+      "rank": 2
+    },
+    "amd": {
+      "event_count": 6,
+      "sentiment_avg": 0.08,
+      "rank": 7
+    },
+    "samsung": {
+      "event_count": 12,
+      "sentiment_avg": 0.07,
+      "rank": 3
+    },
+    "skhynix": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 11
+    },
+    "tsmc": {
+      "event_count": 9,
+      "sentiment_avg": 0.17,
+      "rank": 4
+    },
+    "micron": {
+      "event_count": 5,
+      "sentiment_avg": -0.1,
+      "rank": 8
+    },
+    "qualcomm": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 9
+    },
+    "lenovo": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 14
+    },
+    "ti": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "meta": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "microsoft": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "dell": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 18
+    },
+    "marvell": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "ymtc": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 16
+    },
+    "phison": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 19
+    },
+    "kioxia": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 20
+    },
+    "broadcom": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 21
+    },
+    "arm": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 17
+    },
+    "hp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 22
+    },
+    "asml": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 23
+    },
+    "cadence": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 24
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 300,
+        "last": 329,
+        "change_pct": -8.8
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-30",
+      "event_count": 60,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 46,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 48,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 46,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 62,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 31,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 7,
+      "sentiment_avg": 0.07
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-30 ~ 2026-12-06）共 300 則事件，重點為「Jensen Huang's comeback didn't close the case: ...」。聯想情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "聯想",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "輝達",
+        "reason": "本週出現 30 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "蘋果",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

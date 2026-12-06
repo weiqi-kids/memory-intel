@@ -1,5 +1,148 @@
 [
   {
+    "id": "nvidia-2026-12-06-001",
+    "date": "2026-12-06",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+    "summary": "\n                             Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once. \n                                                      ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-06-002",
+    "date": "2026-12-06",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Capital One Financial: It's Time To Go Long The High-Yield Preferred Stock",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4974614-capital-one-financial-time-to-go-long-high-yield-preferred-stock?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-06-003",
+    "date": "2026-12-06",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "inventory",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia Drama And A Hawkish Fed May Hit Stocks Hard This Week",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4975166-nvidia-drama-and-hawkish-fed-may-hit-stocks-hard-this-week?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-06-004",
+    "date": "2026-12-06",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "NWPX Infrastructure: Stronger Earnings, But Limited Upside",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4975210-nwpx-infrastructure-stronger-earnings-but-limited-upside?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-06-005",
+    "date": "2026-12-06",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Qualcomm Is Adding AI Data Center Revenue From The Hyperscalers, Shares Are Still Undervalued",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4975190-qualcomm-is-adding-ai-data-center-revenue-from-the-hyperscalers-shares-are-still-undervalued?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-06-006",
+    "date": "2026-12-06",
+    "companies": [
+      "intel",
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s Moore Threads Delivers 20,000 MTT S5000 GPUs For A Single AI Cluster, Marking Its Largest Deployment Yet And Another Step Towards Replacing NVIDIA Hardware",
+    "summary": "NVIDIA’s CUDA moat and the superior compute of its AI GPUs are well-known attributes of its accelerators, but that’s not stopping China from gaining autonomy from the graphics chip manufacturer, espec",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-06-007",
+    "date": "2026-12-06",
+    "companies": [
+      "skhynix",
+      "qualcomm"
+    ],
+    "topics": [
+      "capacity",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Qualcomm CEO Cristiano Amon’s Dream Of Phones Running 100B LLMs By 2028 Just Hit A Massive Wall As SK hynix Halts 24GB LPDDR5X RAM Production",
+    "summary": "A bold claim was made by Qualcomm CEO Cristiano Amon, who believes that smartphones will have the capability to run 100B AI models by 2028. Unfortunately, South Korean memory giant SK hynix is going t",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hp-2026-12-05-001",
     "date": "2026-12-05",
     "companies": [
@@ -387,6 +530,221 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-05-021",
+    "date": "2026-12-05",
+    "companies": [
+      "skhynix",
+      "samsung"
+    ],
+    "topics": [
+      "dram_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea's record chip exports mask growing risks in China",
+    "summary": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices coul",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-022",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
+    "summary": "China's AI labs have shown that Huawei's Ascend chips can run frontier models in production. What they have not settled is whether the domestic supply chain can build enough of them and make money doi",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-023",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\"",
+    "summary": "Quantum computing will drive constructive innovation in four areas: manufacturing, materials, quantum finance, and big data. It will also bring disruptive innovation, and the hardest hit will be digit",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "google-2026-12-05-024",
+    "date": "2026-12-05",
+    "companies": [
+      "google",
+      "amd",
+      "meta",
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
+    "summary": "AI computing is driving up power per rack, and existing data centre buildings are hard to retrofit. To deal with both problems, Google, Meta, Nvidia and AMD have for the first time jointly released a ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-025",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: AI industry's inconvenient truth &mdash; one company's revenue is another's cost",
+    "summary": "For much of 2026, an unusual measure of employee productivity took hold across the technology industry: how many AI tokens an employee could consume.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-026",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "TiMotion opens Vietnam plant, targets 2Q27 mass production",
+    "summary": "TiMotion Technology has opened a new production base in Ho Chi Minh City, Vietnam, and plans to begin Phase 1 mass production in the second quarter of 2027. The expansion is expected to increase the g",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261204PD221/production-plant-capacity-manufacturing-supply-chain.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-027",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "dram_price",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+    "summary": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to <em>DIGITIMES</em> analyst Henry Chang. Notebook shipments are expected to fall more than 15",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-028",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "shortage",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
+    "summary": "Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key comp",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-029",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "positive",
+    "title": "Tech Forum 2027: AI server CPU volumes set to double",
+    "summary": "The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-030",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia's H200 China bids named two 'fake' OEMs",
+    "summary": "Nvidia's applications to sell H200 chips to Alibaba, Tencent, Baidu and BYD listed two little-known Chinese firms as the server makers that would handle the chips, firms a senior US lawmaker described",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-05-031",
+    "date": "2026-12-05",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia tracks GPUs only at Southeast Asia's small clouds, not US giants, Huang says",
+    "summary": "Nvidia requires its GPU-tracking software only at small regional cloud operators in Southeast Asia, CEO Jensen Huang told US lawmakers, saying the large American cloud providers that run most of the r",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261205VL205/nvidia-asia-software-chips-data.html",
         "type": "rss"
       }
     ]
