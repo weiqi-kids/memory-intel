@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:24:12.696021Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "micron-2026-12-11-006",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端",
+        "涉及產能"
+      ],
+      "title": "Unimicron lifts 2027 capex budget by half as November revenue jumps 71%",
+      "companies": [
+        "micron"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD200/unimicron-asic-gpu-demand-revenue.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "nvidia-2026-12-11-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Six things to watch in Jensen Huang's statement to House Intelligence",
+      "companies": [
+        "nvidia",
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211VL206/nvidia-jensen-huang-ceo-chips-security.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-11-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ta Tun Electric targets AI data center cables and US market as Taipower orders top NT$10B",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD203/revenue-2027-taiwan-power-company-aidc-demand.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-11-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "MediaTek November revenue jumps 52% as ASIC revenue starts to contribute",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD201/revenue-mediatek-2026-tpu-growth.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-11-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AIDC adds NT$327B in orders, prepares US plant to pursue local business",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261210PD203/aidc-business-plant-earnings-2026.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "intel",
+        "count": 2
+      },
+      {
+        "id": "nvidia",
+        "count": 1
+      },
+      {
+        "id": "micron",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "capex",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 300,
+    "dup_title": 92,
+    "too_old": 61,
+    "gate1_blocked": 51,
+    "gate2_blocked": 38,
+    "passed": 58,
+    "pass_rate": "27.9%",
+    "gate2_block_rate": "18.3%",
+    "gate2_samples": [
+      "Stopping Metals and Dimers Before They Print",
+      "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "Supermicro Issues Statement on US Department of Justice Superseding Indictment"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為英特爾、輝達、美光相關動態：「Unimicron lifts 2027 capex budget by half as November rev...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Unimicron lifts 2027 capex budget by half as November revenue jumps 71%（資本支出、財報）",
+        "level": "red"
+      },
+      {
+        "text": "Six things to watch in Jensen Huang's statement to House Intelligence（半導體/記憶體通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
