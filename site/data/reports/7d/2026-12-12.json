@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:23:36.224642Z",
+  "generated_at": "2026-12-12T23:57:41.987901Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,46 +18,46 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 108,
+      "this_week": 123,
       "last_week": 126,
-      "week_over_week_change": "-14%",
-      "sentiment_this_week": 0.06
+      "week_over_week_change": "-2%",
+      "sentiment_this_week": 0.07
     },
     "inventory": {
-      "this_week": 7,
+      "this_week": 8,
       "last_week": 10,
-      "week_over_week_change": "-30%",
-      "sentiment_this_week": 0.13
+      "week_over_week_change": "-20%",
+      "sentiment_this_week": 0.11
     },
     "earnings": {
-      "this_week": 25,
+      "this_week": 34,
       "last_week": 41,
-      "week_over_week_change": "-39%",
-      "sentiment_this_week": 0.16
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": 0.12
     },
     "ai_server": {
-      "this_week": 6,
+      "this_week": 8,
       "last_week": 7,
-      "week_over_week_change": "-14%",
-      "sentiment_this_week": 0.25
+      "week_over_week_change": "+14%",
+      "sentiment_this_week": 0.38
     },
     "capacity": {
-      "this_week": 11,
+      "this_week": 16,
       "last_week": 28,
-      "week_over_week_change": "-61%",
-      "sentiment_this_week": 0.21
+      "week_over_week_change": "-43%",
+      "sentiment_this_week": 0.2
     },
     "ddr5": {
-      "this_week": 7,
+      "this_week": 8,
       "last_week": 5,
-      "week_over_week_change": "+40%",
+      "week_over_week_change": "+60%",
       "sentiment_this_week": 0.05
     },
     "capex": {
-      "this_week": 11,
+      "this_week": 13,
       "last_week": 15,
-      "week_over_week_change": "-27%",
-      "sentiment_this_week": 0.14
+      "week_over_week_change": "-13%",
+      "sentiment_this_week": 0.15
     },
     "shortage": {
       "this_week": 4,
@@ -66,10 +66,10 @@
       "sentiment_this_week": -0.12
     },
     "guidance": {
-      "this_week": 3,
+      "this_week": 4,
       "last_week": 6,
-      "week_over_week_change": "-50%",
-      "sentiment_this_week": 0.0
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": -0.1
     },
     "hbm": {
       "this_week": 3,
@@ -78,10 +78,10 @@
       "sentiment_this_week": 0.5
     },
     "nand_price": {
-      "this_week": 4,
+      "this_week": 5,
       "last_week": 0,
       "week_over_week_change": "N/A",
-      "sentiment_this_week": 0.1
+      "sentiment_this_week": 0.08
     },
     "euv": {
       "this_week": 1,
@@ -104,29 +104,29 @@
   },
   "company_7d_summary": {
     "nvidia": {
-      "event_count": 20,
-      "sentiment_avg": -0.05,
+      "event_count": 24,
+      "sentiment_avg": -0.04,
       "rank": 1
     },
     "qualcomm": {
-      "event_count": 3,
-      "sentiment_avg": 0.0,
-      "rank": 7
+      "event_count": 4,
+      "sentiment_avg": 0.12,
+      "rank": 8
     },
     "intel": {
-      "event_count": 12,
-      "sentiment_avg": 0.08,
+      "event_count": 14,
+      "sentiment_avg": 0.07,
       "rank": 2
     },
     "skhynix": {
       "event_count": 8,
       "sentiment_avg": 0.19,
-      "rank": 4
+      "rank": 5
     },
     "dell": {
       "event_count": 2,
       "sentiment_avg": -0.5,
-      "rank": 11
+      "rank": 12
     },
     "google": {
       "event_count": 12,
@@ -136,32 +136,32 @@
     "microsoft": {
       "event_count": 2,
       "sentiment_avg": 0.25,
-      "rank": 12
+      "rank": 13
     },
     "micron": {
-      "event_count": 3,
-      "sentiment_avg": 0.33,
-      "rank": 8
+      "event_count": 5,
+      "sentiment_avg": 0.2,
+      "rank": 7
     },
     "ymtc": {
       "event_count": 3,
       "sentiment_avg": 0.17,
-      "rank": 9
+      "rank": 10
     },
     "samsung": {
-      "event_count": 7,
-      "sentiment_avg": 0.07,
-      "rank": 5
+      "event_count": 10,
+      "sentiment_avg": 0.1,
+      "rank": 4
     },
     "tsmc": {
-      "event_count": 5,
-      "sentiment_avg": -0.05,
+      "event_count": 7,
+      "sentiment_avg": 0.03,
       "rank": 6
     },
     "asml": {
       "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 13
+      "rank": 14
     },
     "applied_materials": {
       "event_count": 1,
@@ -196,12 +196,12 @@
     "cxmt": {
       "event_count": 3,
       "sentiment_avg": 0.25,
-      "rank": 10
+      "rank": 11
     },
     "screen": {
       "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 14
+      "rank": 15
     },
     "marvell": {
       "event_count": 1,
@@ -214,9 +214,9 @@
       "rank": 23
     },
     "amd": {
-      "event_count": 2,
+      "event_count": 4,
       "sentiment_avg": 0.0,
-      "rank": 15
+      "rank": 9
     },
     "phison": {
       "event_count": 1,
@@ -242,14 +242,24 @@
       "event_count": 1,
       "sentiment_avg": 0.0,
       "rank": 28
+    },
+    "oracle": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 29
+    },
+    "hp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 30
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 271,
+        "this": 303,
         "last": 319,
-        "change_pct": -15.0
+        "change_pct": -5.0
       }
     }
   },
@@ -286,12 +296,12 @@
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
-      "sentiment_avg": 0.0
+      "event_count": 32,
+      "sentiment_avg": 0.1
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 271 則事件，重點為「China’s Moore Threads Delivers 20,000 MTT S5000...」。戴爾、Supermicro情緒偏負面，建議留意相關風險。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 303 則事件，重點為「China’s Moore Threads Delivers 20,000 MTT S5000...」。戴爾、Supermicro情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
         "company": "戴爾",
@@ -303,7 +313,7 @@
       },
       {
         "company": "輝達",
-        "reason": "本週出現 20 則相關事件且情緒偏負面，需特別關注。"
+        "reason": "本週出現 24 則相關事件且情緒偏負面，需特別關注。"
       }
     ]
   },

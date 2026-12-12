@@ -1,8 +1,82 @@
 {
   "date": "2026-12-12",
-  "total_events": 0,
-  "by_company": {},
-  "by_topic": {},
+  "total_events": 32,
+  "by_company": {
+    "amd": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "intel": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "nvidia": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "samsung": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "tsmc": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "micron": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "oracle": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hp": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "qualcomm": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 15,
+      "sentiment_avg": 0.13
+    },
+    "capacity": {
+      "count": 5,
+      "sentiment_avg": 0.2
+    },
+    "nand_price": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ddr5": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "capex": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "earnings": {
+      "count": 9,
+      "sentiment_avg": 0.01
+    },
+    "ai_server": {
+      "count": 2,
+      "sentiment_avg": 0.75
+    },
+    "guidance": {
+      "count": 1,
+      "sentiment_avg": -0.38
+    },
+    "inventory": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
   "baselines_used": {
     "companies": {
       "samsung": {
@@ -110,5 +184,16 @@
       }
     }
   },
-  "supply_chain_activity": []
+  "supply_chain_activity": [
+    {
+      "from": "samsung",
+      "to": "tsmc",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "capex",
+        "industry_general"
+      ]
+    }
+  ]
 }

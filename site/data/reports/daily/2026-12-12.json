@@ -1,29 +1,307 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:23:36.074637Z",
-  "top_events": [],
-  "anomalies": [],
-  "topic_trends": {},
-  "supply_chain_activity": [],
-  "stats": {
-    "total_events": 0,
-    "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+  "generated_at": "2026-12-12T23:57:41.857788Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "micron-2026-12-12-025",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Oracle, Micron To Headline Earnings In A Quiet Week",
+      "companies": [
+        "micron",
+        "oracle"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://seekingalpha.com/article/4977187-oracle-micron-to-headline-earnings-in-a-quiet-week?source=feed_all_articles"
     },
-    "top_companies": [],
-    "top_topics": []
+    {
+      "rank": 2,
+      "event_id": "amd-2026-12-12-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "companies": [
+        "amd",
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work"
+    },
+    {
+      "rank": 3,
+      "event_id": "hp-2026-12-12-028",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering Sample, Even Though Mobile Chips Aren’t Due Until Second Half Of 2027",
+      "companies": [
+        "hp",
+        "intel"
+      ],
+      "related": {
+        "customers": [
+          "hp"
+        ],
+        "suppliers": [
+          "intel"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu/"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung-2026-12-12-008",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及產能"
+      ],
+      "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+      "companies": [
+        "samsung",
+        "tsmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-12-012",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "情緒極端",
+        "涉及 AI 伺服器"
+      ],
+      "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ai_server"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.13,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "nand_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.38,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "samsung",
+      "to": "tsmc",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "capex",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 32,
+    "sentiment_distribution": {
+      "positive": 6,
+      "neutral": 25,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 4
+      },
+      {
+        "id": "samsung",
+        "count": 3
+      },
+      {
+        "id": "amd",
+        "count": 2
+      },
+      {
+        "id": "intel",
+        "count": 2
+      },
+      {
+        "id": "tsmc",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "capacity",
+        "count": 5
+      },
+      {
+        "id": "capex",
+        "count": 2
+      },
+      {
+        "id": "ai_server",
+        "count": 2
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 310,
-    "dup_title": 93,
-    "too_old": 62,
-    "gate1_blocked": 55,
-    "gate2_blocked": 39,
-    "passed": 61,
-    "pass_rate": "28.1%",
-    "gate2_block_rate": "18.0%",
+    "total_raw": 620,
+    "dup_title": 217,
+    "too_old": 124,
+    "gate1_blocked": 107,
+    "gate2_blocked": 79,
+    "passed": 93,
+    "pass_rate": "23.1%",
+    "gate2_block_rate": "19.6%",
     "gate2_samples": [
       "Stopping Metals and Dimers Before They Print",
       "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -34,15 +312,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無記憶體產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 32 則事件，焦點為輝達、三星、超微相關動態：「Oracle, Micron To Headline Earnings In A Quiet Week」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Oracle, Micron To Headline Earnings In A Quiet Week（財報）",
+        "level": "red"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in ear...（半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "NAND 價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

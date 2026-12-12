@@ -1,5 +1,612 @@
 [
   {
+    "id": "unknown-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+    "summary": "\n                             The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities. \n                                   ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-002",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling",
+    "summary": "\n                             Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gaug",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-003",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "nand_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
+    "summary": "\n                             We run through everything you might have missed on our Premium subscription service, including extensive tests around the best memory speeds for AM5 CPUs, an exploration ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-12-004",
+    "date": "2026-12-12",
+    "companies": [
+      "amd",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+    "summary": "\n                             The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-005",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
+    "summary": "\n                             Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23%",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-006",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+    "summary": "\n                             A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mailbox inside a cardboard box with crumpled paper for padding. \n        ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-12-007",
+    "date": "2026-12-12",
+    "companies": [
+      "amd",
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+    "summary": "\n                             These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays. \n         ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-12-008",
+    "date": "2026-12-12",
+    "companies": [
+      "samsung",
+      "tsmc"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+    "summary": "\n                             Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Sa",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-009",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+    "summary": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconduc",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-010",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+    "summary": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established sub",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-12-011",
+    "date": "2026-12-12",
+    "companies": [
+      "samsung",
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+    "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and T",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-012",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "positive",
+    "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+    "summary": "China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route C",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-12-013",
+    "date": "2026-12-12",
+    "companies": [
+      "micron"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+    "summary": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the founda",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-014",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "capex",
+      "ai_server"
+    ],
+    "impact": "positive",
+    "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
+    "summary": "As demand from AI servers for high-end MLCCs surges, Taiyo Yuden is accelerating capital expenditures to expand production capacity.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-015",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "negative",
+    "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+    "summary": "Five of six Taiwanese display driver IC (DDI) firms &ndash; Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY &ndash; reported year-over-year revenue growth in November 2026, while Foc",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-016",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+    "summary": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-017",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-018",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-019",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Puuilo Oyj 2027 Q3 - Results - Earnings Call Presentation",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977403-puuilo-oyj-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-020",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977402-transcontinental-inc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-021",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Morgan Stanley: Capital Gains Could Spike Return On High-Yielding Preferred Stock (Upgrade)",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977211-morgan-stanley-capital-gains-could-spike-return-on-high-yielding-preferred-stock?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-022",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Invesco Summit Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977400-invesco-summit-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-023",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Calamos Emerging Economies Strategy Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977398-calamos-emerging-economies-strategy-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-024",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Neocloud Panic Has Chips Oversold",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977386-the-neocloud-panic-has-chips-oversold?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-12-025",
+    "date": "2026-12-12",
+    "companies": [
+      "micron",
+      "oracle"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Oracle, Micron To Headline Earnings In A Quiet Week",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977187-oracle-micron-to-headline-earnings-in-a-quiet-week?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-12-026",
+    "date": "2026-12-12",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Modder Combines NVIDIA Reflex 2 Frame Warp With 6X Frame Generation In Cyberpunk 2077, Pushing The Game To 360 FPS",
+    "summary": "A new ReShade add-on brought NVIDIA's Reflex 2 Frame Wrap technology to Cyberpunk 2077 while also allowing DLSS Frame Generation to work alongside. Frame Warp for ReShade for Cyberpunk 2077 Enables NV",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-12-027",
+    "date": "2026-12-12",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Atomic Heart: The CUBE Confirms Support for the Entire NVIDIA DLSS Suite (Including DLSS 5), Already Visible in the New Trailer Aired at The Game Awards",
+    "summary": "Cyprus-based developer Mundfish announced that its upcoming game, Atomic Heart: The CUBE, will launch on PC with NVIDIA DLSS 5 support. Indeed, it will actually feature the entire DLSS suite: Super Re",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/atomic-heart-the-cube-nvidia-dlss-5-support-tga-2026-trailer/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hp-2026-12-12-028",
+    "date": "2026-12-12",
+    "companies": [
+      "hp",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering Sample, Even Though Mobile Chips Aren’t Due Until Second Half Of 2027",
+    "summary": "Another EliteBook surfaces online, featuring one of the early engineering samples from the upcoming Nova Lake mobile family. HP EliteBook X Flip G3i Spotted Running 8-Core Nova Lake Engineering Sample",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-12-029",
+    "date": "2026-12-12",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon Customer Picks Up A $1,100 4TB Samsung 990 PRO SSD From A Locker, Only To Discover A Peeled Security Seal And An Empty Plastic Tray Inside",
+    "summary": "Considering the prices of high-end NVMe SSDs, products like Samsung’s 990 PRO will easily become a target for theft, especially for the higher capacity variants. A PC builder who purchased the 4TB dri",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amazon-customer-empty-1100-samsung-990-pro-4tb-ssd/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-12-030",
+    "date": "2026-12-12",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+    "summary": "Think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an inde",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-12-031",
+    "date": "2026-12-12",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Snapdragon 8 Elite Extreme Gen 7 Reportedly Drops On-Package Memory For A Bare-Die Laptop Layout, A Decision That Could Shed 250mAh Of Battery Capacity",
+    "summary": "In addition to making smartphone manufacturers livid by cutting off LPDDR6 RAM support and sacrificing 25 percent of memory bandwidth, Qualcomm is now reportedly overhauling the physical packaging of ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-032",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Anthropic’s Interpretability Tools Translated Claude Mythos’ Internal State Into Words Like ‘WTF / I’m Livid’ And ‘Gaslighting’ After A User Edited Its Memory",
+    "summary": "In another surprising disclosure, AI lab Anthropic has revealed that its Claude Mythos model used self-imposed ethical boundaries to refuse an ethical guideline laid out by a monitor. The model went a",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/anthropics-interpretability-tools-translated-claude-mythos-internal-state-into-words-like-wtf-im-livid-and-gaslighting-after-a-user-edited-its-memory/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [],
