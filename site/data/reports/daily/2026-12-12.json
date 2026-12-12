@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:23:36.074637Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 93,
+    "too_old": 62,
+    "gate1_blocked": 55,
+    "gate2_blocked": 39,
+    "passed": 61,
+    "pass_rate": "28.1%",
+    "gate2_block_rate": "18.0%",
+    "gate2_samples": [
+      "Stopping Metals and Dimers Before They Print",
+      "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "Supermicro Issues Statement on US Department of Justice Superseding Indictment"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無記憶體產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
