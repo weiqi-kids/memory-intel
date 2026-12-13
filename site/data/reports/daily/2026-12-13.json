@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:41:28.033818Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nvidia-2026-12-13-005",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及產能",
+        "涉及 AI 伺服器"
+      ],
+      "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029",
+      "companies": [
+        "nvidia",
+        "amd",
+        "google",
+        "aws"
+      ],
+      "related": {
+        "customers": [
+          "google",
+          "aws"
+        ],
+        "suppliers": [
+          "nvidia",
+          "amd"
+        ]
+      },
+      "topics": [
+        "capacity",
+        "ai_server",
+        "shortage"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "intel-2026-12-13-018",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及",
+        "涉及產能",
+        "涉及先進封裝"
+      ],
+      "title": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T",
+      "companies": [
+        "intel",
+        "microsoft"
+      ],
+      "related": {
+        "customers": [
+          "microsoft"
+        ],
+        "suppliers": [
+          "intel"
+        ]
+      },
+      "topics": [
+        "capacity",
+        "capex",
+        "earnings",
+        "advanced_packaging",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261210VL204/intel-intel-3-demand-cpu-microsoft.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "nvidia-2026-12-13-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+      "companies": [
+        "nvidia",
+        "tsmc",
+        "intel",
+        "google"
+      ],
+      "related": {
+        "customers": [
+          "nvidia",
+          "google"
+        ],
+        "suppliers": [
+          "nvidia",
+          "tsmc",
+          "intel"
+        ]
+      },
+      "topics": [
+        "inventory",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "tsmc-2026-12-13-012",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及產能"
+      ],
+      "title": "Agentic AI drives computing and power demand, testing TSMC and ODMs on carbon and grid constraints",
+      "companies": [
+        "tsmc",
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD212/demand-tsmc-data-center-aws-capacity.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-13-002",
+      "importance_score": 0.8,
+      "importance_reasons": [
+        "涉及 HBM"
+      ],
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 22,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "shortage": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    },
+    "advanced_packaging": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "google",
+      "to": "nvidia",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "inventory",
+        "ai_server",
+        "capacity",
+        "shortage",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "intel",
+      "to": "tsmc",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "inventory",
+        "capacity",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 35,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 29,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "intel",
+        "count": 6
+      },
+      {
+        "id": "nvidia",
+        "count": 5
+      },
+      {
+        "id": "tsmc",
+        "count": 4
+      },
+      {
+        "id": "samsung",
+        "count": 3
+      },
+      {
+        "id": "google",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 22
+      },
+      {
+        "id": "earnings",
+        "count": 11
+      },
+      {
+        "id": "capacity",
+        "count": 6
+      },
+      {
+        "id": "capex",
+        "count": 4
+      },
+      {
+        "id": "hbm",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 118,
+    "too_old": 62,
+    "gate1_blocked": 50,
+    "gate2_blocked": 45,
+    "passed": 35,
+    "pass_rate": "18.2%",
+    "gate2_block_rate": "23.4%",
+    "gate2_samples": [
+      "Stopping Metals and Dimers Before They Print",
+      "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "Supermicro Issues Statement on US Department of Justice Superseding Indictment"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 35 則事件，焦點為英特爾、輝達、台積電相關動態：「AI accelerators, server CPUs drive ABF substrate shortage...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029（產能、AI 伺服器、缺貨）",
+        "level": "red"
+      },
+      {
+        "text": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose ex...（產能、資本支出、財報、先進封裝、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "缺貨話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

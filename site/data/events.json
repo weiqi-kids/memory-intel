@@ -1,5 +1,690 @@
 [
   {
+    "id": "tsmc-2026-12-13-001",
+    "date": "2026-12-13",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+    "summary": "\n                             SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best. \n                                            ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-002",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+    "summary": "\n                             Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027. \n                                                                         ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-13-003",
+    "date": "2026-12-13",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+    "summary": "\n                             Five TSMC Lego sets are up for pre-order on the official employee store. \n                                                                                                ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-13-004",
+    "date": "2026-12-13",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+    "summary": "\n                             Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs. \n                                                       ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-13-005",
+    "date": "2026-12-13",
+    "companies": [
+      "nvidia",
+      "amd",
+      "google",
+      "aws"
+    ],
+    "topics": [
+      "capacity",
+      "ai_server",
+      "shortage"
+    ],
+    "impact": "neutral",
+    "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029",
+    "summary": "Global demand for AI computing infrastructure is sweeping through the technology industry, with orders from Nvidia, AMD, Google, Amazon Web Services (AWS) and other major cloud service providers (CSPs",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-006",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maserati's Huawei alliance exposes a shifting balance of technological power in the automotive industry",
+    "summary": "The technological expertise embedded within Europe's automotive manufacturing ecosystem, coupled with the distinct appeal of its revered automotive heritage, has long underpinned the international com",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL218/automotive-huawei-automotive-industry-europe-industrial.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-13-007",
+    "date": "2026-12-13",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Electronics reshapes HBM R&amp;D, adds logic team for custom memory",
+    "summary": "Samsung Electronics is continuing to reorganize its high-bandwidth memory (HBM) research and development structure, moving from a dedicated team in 2024 and integration into its DRAM design organizati",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-008",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Amazon's launch procurement spree put the economics of independent rocket manufacturing to the test",
+    "summary": "From spacecraft manufacturing to the establishment of constellation-scale satellite connectivity, proliferating investments in aerospace-related initiatives have given rise to an industry increasingly",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL212/manufacturing-launch-amazon-commercial-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-13-009",
+    "date": "2026-12-13",
+    "companies": [
+      "nvidia",
+      "tsmc",
+      "intel",
+      "google"
+    ],
+    "topics": [
+      "inventory",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+    "summary": "In the latest episode of <em>Luke's Talkroom</em>, the podcast hosted by DIGITIMES senior analyst Luke Lin, Lin looks at how the storm over Nvidia's congressional hearings is hitting Taiwan's stock ma",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-010",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sumitomo Electric eyes AI optical communications investment in Japan, US, Southeast Asia",
+    "summary": "AI-driven data center construction is prompting Sumitomo Electric Industries to consider building a new optical fiber plant, with Japan, the US, and Southeast Asia among the candidate locations. The f",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD238/sumitomo-electric-data-center-asia-investment-plant.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-011",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "iST November 2026 revenue rises 19.54% MoM on AI verification and PCR sockets",
+    "summary": "iST, a major semiconductor verification and test interface solutions provider, posted consolidated revenue of NT$431 million (US$13 million) in November 2026, up 19.54% month-over-month and 7.48% year",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD240/revenue-2026-demand-development-ai-chip.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-13-012",
+    "date": "2026-12-13",
+    "companies": [
+      "tsmc",
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Agentic AI drives computing and power demand, testing TSMC and ODMs on carbon and grid constraints",
+    "summary": "As artificial intelligence evolves beyond generative models toward agentic AI, computing requirements are shifting in fundamental ways. Unlike model training, which relies on sustained, high-load comp",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD212/demand-tsmc-data-center-aws-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-13-013",
+    "date": "2026-12-13",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung pushes for equipment standards in autonomous chip fabs",
+    "summary": "Samsung Electronics is pushing for common technical standards to automate equipment maintenance in semiconductor fabs, where inspections, component replacement and other servicing tasks still rely hea",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211VL223/equipment-samsung-manufacturing-component-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-014",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "India roundup: India's semiconductor and electronics supply chains expand amid investment hurdles",
+    "summary": "India is pursuing domestic semiconductor materials, chip testing, rare earth magnets and AI hardware manufacturing, though import dependence, project uncertainties and regulatory challenges continue t",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261212VL200/electronics-investment-manufacturing-hardware-materials.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-015",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX dominance spurs rivals as Blue Origin, European rocket makers gear up for pivotal 2027",
+    "summary": "With the rise of satellite communications and plans by several technology companies to deploy low Earth orbit (LEO) data centers, the global space industry is entering a new phase characterized by hig",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD216/launch-spacex-satellite-communications-2027-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-016",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan startups target South Korea supply chains, seek Hyundai orders",
+    "summary": "Taiwan startups are accelerating their expansion into South Korea. At the COMEUP 2026 startup exhibition in Seoul, Startup Island TAIWAN (SIT) &ndash; a national startup brand jointly established by T",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261211PD232/taiwan-hyundai-startup-expansion-brand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-017",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gallium oxide's first buyers: the military and 10,000V wind power",
+    "summary": "Gallium oxide (Ga&#8322;O&#8323;) is the latest ultra-wide bandgap semiconductor to be called the successor to silicon carbide. Its first real customers, though, are not carmakers or phone-charger bra",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210VL215/military-wind-power-gallium-oxide-market-silicon.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-13-018",
+    "date": "2026-12-13",
+    "companies": [
+      "intel",
+      "microsoft"
+    ],
+    "topics": [
+      "capacity",
+      "capex",
+      "earnings",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T",
+    "summary": "Intel is moving Intel 3 production back to Oregon and running some layers in Arizona to chase server CPU demand it cannot yet meet, chief financial officer David Zinsner said on December 9, 2026. He a",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210VL204/intel-intel-3-demand-cpu-microsoft.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-13-019",
+    "date": "2026-12-13",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "DIGITIMES Insight: Taiwan's CCS expansion hinges on shared infrastructure as capture and transport investment lags",
+    "summary": "DIGITIMES Intelligence observes that although Taiwan has begun developing geological carbon storage sites, insufficient investment in carbon capture facilities among major industrial emitters and a la",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210PD224/taiwan-ccs-digitimes-investment-infrastructure.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-020",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Taiwan's economy grows over 3x faster despite strong chip exports",
+    "summary": "Semiconductors now make up nearly the same share of exports in Taiwan and South Korea. Yet, Taiwan's economy is growing several times faster, a gap that South Korean media analysis traces to structura",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210PD206/taiwan-exports-economy-2026-semiconductors.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-13-021",
+    "date": "2026-12-13",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Automakers in China explore paid driving assistance as software revenue becomes a priority",
+    "summary": "China-based automaker Xpeng has announced plans to introduce its Turing AI intelligent driving subscription service for new vehicle buyers worldwide starting in the second quarter of 2027. Meanwhile, ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210PD211/software-revenue-automakers-development-investment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-022",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Commentary: AI-driven chip inflation reaches Taiwan's car market as Hotai plans Toyota price hikes",
+    "summary": "Rising chip costs driven by the AI boom have reached Taiwan's car market. Hotai Motor, Taiwan's largest auto company and distributor of Toyota vehicles, said it plans to raise prices across Toyota's n",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261210PD221/toyota-price-taiwan-inflation-market.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-023",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "TCW Core Plus Bond ETF Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977470-tcw-core-plus-bond-etf-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-024",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "BNY Mellon California AMT-Free Municipal Bond Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977468-bny-mellon-california-amt-free-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-025",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Franklin Municipal Enhanced Income SMA Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977467-franklin-municipal-enhanced-income-sma-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-026",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "inventory",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Gabelli Comstock Capital Value Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977464-gabelli-comstock-capital-value-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-027",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "John Hancock Multimanager 2065 Lifetime Portfolio Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977463-john-hancock-multimanager-2065-lifetime-portfolio-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-028",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Goldman Sachs Tactical Tilt Overlay Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977462-goldman-sachs-tactical-tilt-overlay-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-029",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Hartford MidCap Value Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977461-hartford-midcap-value-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-030",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Janus Henderson Overseas ADR Managed Account Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977460-janus-henderson-overseas-adr-managed-account-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-13-031",
+    "date": "2026-12-13",
+    "companies": [
+      "nvidia",
+      "broadcom"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Broadcom Is The Classic Anti-Nvidia Trade",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4977457-broadcom-classic-anti-nvidia-trade?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-032",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan",
+    "summary": "DDR5 memory kits are becoming more expensive even though the chips have become cheaper. DRAMeXchange Data Reveals a 10% Drop in 16 Gb DDR5 Chip, but Retail Memory Kit Prices Continue to Grow It has be",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-13-033",
+    "date": "2026-12-13",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capex"
+    ],
+    "impact": "neutral",
+    "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner’s Study",
+    "summary": "Artificial intelligence may be making it easier than ever to fabricate scientific data, but it could also become academia's most powerful weapon against research misconduct. Research integrity startup",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-13-034",
+    "date": "2026-12-13",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "This Could Be Your Last Chance To Grab Samsung’s High-Performance And High-Capacity 990 PRO, With The 4TB PCIe NVMe Gen 4 SSD Available On Amazon At $400 Off",
+    "summary": "Anyone building a high-end gaming PC, expanding their PlayStation 5 storage, or editing massive 8K video projects knows how quickly 4TB flagship SSDs push past the four-figure mark at this time thanks",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/save-400-samsung-990-pro-4tb-ssd-amazon-deal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-13-035",
+    "date": "2026-12-13",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027",
+    "summary": "China is seemingly preparing to scale its domestic LLMs from 1 trillion parameters to 10 trillion parameters in 2027 using nothing more than homegrown silicon rather than maintaining its reliance on N",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/huawei-vp-china-ai-scale-without-nvidia-gpus-llms-1t-to-10t-parameters-ascend-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-12-001",
     "date": "2026-12-12",
     "companies": [],
