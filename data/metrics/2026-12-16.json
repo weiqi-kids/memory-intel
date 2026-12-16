@@ -1,25 +1,25 @@
 {
   "date": "2026-12-16",
-  "total_events": 15,
+  "total_events": 48,
   "by_company": {
     "apple": {
-      "count": 2,
-      "sentiment_avg": 0.0
+      "count": 4,
+      "sentiment_avg": 0.12
     },
     "google": {
-      "count": 1,
-      "sentiment_avg": 0.5
+      "count": 3,
+      "sentiment_avg": 0.0
     },
     "nvidia": {
-      "count": 4,
+      "count": 9,
       "sentiment_avg": 0.0
     },
     "intel": {
-      "count": 2,
-      "sentiment_avg": 0.0
+      "count": 3,
+      "sentiment_avg": -0.17
     },
     "tsmc": {
-      "count": 1,
+      "count": 2,
       "sentiment_avg": 0.0
     },
     "arm": {
@@ -27,8 +27,8 @@
       "sentiment_avg": 0.0
     },
     "microsoft": {
-      "count": 1,
-      "sentiment_avg": 0.5
+      "count": 2,
+      "sentiment_avg": 0.25
     },
     "qualcomm": {
       "count": 1,
@@ -43,34 +43,82 @@
       "sentiment_avg": 0.0
     },
     "micron": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "ti": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "samsung": {
+      "count": 2,
+      "sentiment_avg": 0.38
+    },
+    "skhynix": {
       "count": 1,
       "sentiment_avg": 0.0
     },
-    "ti": {
+    "amd": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "dell": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "meta": {
       "count": 1,
       "sentiment_avg": 0.0
     }
   },
   "by_topic": {
     "earnings": {
-      "count": 2,
-      "sentiment_avg": 0.25
+      "count": 4,
+      "sentiment_avg": 0.12
     },
     "ai_server": {
-      "count": 1,
+      "count": 2,
       "sentiment_avg": 0.0
     },
     "industry_general": {
-      "count": 10,
-      "sentiment_avg": 0.1
+      "count": 32,
+      "sentiment_avg": 0.04
     },
     "inventory": {
-      "count": 2,
+      "count": 3,
       "sentiment_avg": 0.0
     },
     "capacity": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "capex": {
       "count": 2,
-      "sentiment_avg": 0.25
+      "sentiment_avg": 0.0
+    },
+    "ddr5": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "hbm": {
+      "count": 1,
+      "sentiment_avg": 0.75
+    },
+    "ai_memory": {
+      "count": 1,
+      "sentiment_avg": 0.75
+    },
+    "shortage": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "dram_price": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "guidance": {
+      "count": 1,
+      "sentiment_avg": 0.0
     }
   },
   "baselines_used": {
@@ -180,5 +228,16 @@
       }
     }
   },
-  "supply_chain_activity": []
+  "supply_chain_activity": [
+    {
+      "from": "apple",
+      "to": "micron",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "ddr5",
+        "industry_general"
+      ]
+    }
+  ]
 }

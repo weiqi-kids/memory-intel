@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:40:03.041627Z",
+  "generated_at": "2026-12-16T18:50:26.087949Z",
   "top_events": [
     {
       "rank": 1,
@@ -35,6 +35,34 @@
     },
     {
       "rank": 2,
+      "event_id": "samsung-2026-12-16-038",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "涉及 HBM",
+        "情緒極端",
+        "涉及 AI 記憶體"
+      ],
+      "title": "Samsung Says General-Purpose DRAM Will Transition to DDR6 & LPDDR7 by 2030 While KV Cache Alone Is Enough To Exhaust The Entire Global DRAM And NAND Supply By 2026–2027",
+      "companies": [
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "ai_memory",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030/"
+    },
+    {
+      "rank": 3,
       "event_id": "arm-2026-12-16-010",
       "importance_score": 0.9,
       "importance_reasons": [
@@ -63,96 +91,77 @@
       "source_url": "https://www.digitimes.com/news/a20261216PR200/nvidia-infrastructure-investment-subsidiary-capacity.html"
     },
     {
-      "rank": 3,
-      "event_id": "unknown-2026-12-16-001",
-      "importance_score": 0.75,
+      "rank": 4,
+      "event_id": "micron-2026-12-16-016",
+      "importance_score": 0.9,
       "importance_reasons": [
-        "涉及財報"
+        "多公司提及",
+        "供應鏈上下游同時提及"
       ],
-      "title": "Altek plans first-quarter 2027 mass production of 3-axis gimbal camera",
-      "companies": [],
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "companies": [
+        "micron",
+        "apple"
+      ],
       "related": {
-        "customers": [],
+        "customers": [
+          "apple"
+        ],
         "suppliers": []
       },
       "topics": [
-        "earnings"
+        "industry_general"
       ],
       "sentiment": {
         "label": "positive",
         "score": 0.5
       },
-      "source_url": "https://www.digitimes.com/news/a20261216PD206/altek-camera-drones-business-production-2027.html"
+      "source_url": null
     },
     {
-      "rank": 4,
-      "event_id": "apple-2026-12-16-002",
-      "importance_score": 0.7,
+      "rank": 5,
+      "event_id": "micron-2026-12-16-025",
+      "importance_score": 0.9,
       "importance_reasons": [
-        "涉及 AI 伺服器"
+        "多公司提及",
+        "供應鏈上下游同時提及"
       ],
-      "title": "Apple ships first Houston-assembled Mac minis as US manufacturing push reaches consumer hardware",
+      "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
       "companies": [
+        "micron",
         "apple"
       ],
       "related": {
-        "customers": [],
+        "customers": [
+          "apple"
+        ],
         "suppliers": []
       },
       "topics": [
-        "ai_server",
+        "ddr5",
         "industry_general"
       ],
       "sentiment": {
         "label": "neutral",
         "score": 0.0
       },
-      "source_url": "https://www.digitimes.com/news/a20261216VL204/apple-mac-mini-manufacturing-shipping-texas.html"
-    },
-    {
-      "rank": 5,
-      "event_id": "google-2026-12-16-004",
-      "importance_score": 0.7,
-      "importance_reasons": [
-        "多公司提及"
-      ],
-      "title": "Commentary: Huawei's smartphone comeback offers lessons in Nvidia geopolitics",
-      "companies": [
-        "google",
-        "nvidia"
-      ],
-      "related": {
-        "customers": [
-          "google"
-        ],
-        "suppliers": [
-          "nvidia"
-        ]
-      },
-      "topics": [
-        "industry_general"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5
-      },
-      "source_url": "https://www.digitimes.com/news/a20261216PD212/huawei-smartphone-foldable-sales.html"
+      "source_url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "earnings": {
-      "today": 2,
+      "today": 4,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.25,
+      "sentiment_today": 0.12,
       "sentiment_7d_avg": null
     },
     "ai_server": {
-      "today": 1,
+      "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -162,17 +171,17 @@
       "sentiment_7d_avg": null
     },
     "industry_general": {
-      "today": 10,
+      "today": 32,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.1,
+      "sentiment_today": 0.04,
       "sentiment_7d_avg": null
     },
     "inventory": {
-      "today": 2,
+      "today": 3,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -182,78 +191,159 @@
       "sentiment_7d_avg": null
     },
     "capacity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
       "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.25,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "ai_memory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "shortage": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "dram_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
       "sentiment_7d_avg": null
     }
   },
-  "supply_chain_activity": [],
+  "supply_chain_activity": [
+    {
+      "from": "apple",
+      "to": "micron",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "ddr5",
+        "industry_general"
+      ]
+    }
+  ],
   "stats": {
-    "total_events": 15,
+    "total_events": 48,
     "sentiment_distribution": {
-      "positive": 4,
-      "neutral": 10,
-      "negative": 1
+      "positive": 7,
+      "neutral": 38,
+      "negative": 3
     },
     "top_companies": [
       {
         "id": "nvidia",
-        "count": 4
+        "count": 9
       },
       {
         "id": "apple",
-        "count": 2
-      },
-      {
-        "id": "intel",
-        "count": 2
+        "count": 4
       },
       {
         "id": "google",
-        "count": 1
+        "count": 3
       },
       {
-        "id": "tsmc",
-        "count": 1
+        "id": "intel",
+        "count": 3
+      },
+      {
+        "id": "micron",
+        "count": 3
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 10
+        "count": 32
       },
       {
         "id": "earnings",
-        "count": 2
+        "count": 4
+      },
+      {
+        "id": "ddr5",
+        "count": 4
       },
       {
         "id": "inventory",
-        "count": 2
+        "count": 3
       },
       {
         "id": "capacity",
-        "count": 2
-      },
-      {
-        "id": "ai_server",
-        "count": 1
+        "count": 3
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 310,
-    "dup_title": 87,
-    "too_old": 73,
-    "gate1_blocked": 53,
-    "gate2_blocked": 37,
-    "passed": 60,
-    "pass_rate": "26.9%",
-    "gate2_block_rate": "16.6%",
+    "total_raw": 590,
+    "dup_title": 178,
+    "too_old": 140,
+    "gate1_blocked": 103,
+    "gate2_blocked": 76,
+    "passed": 93,
+    "pass_rate": "22.6%",
+    "gate2_block_rate": "18.4%",
     "gate2_samples": [
       "What Should Companies Invest in When AI Models Keep Getting Better?",
       "Apple Music introduces Selfie Sing",
@@ -264,18 +354,18 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 15 則事件，焦點為輝達、蘋果、英特爾相關動態：「Top Ten Auto IC Vendors In Q3」。整體情緒偏正面，市場信心回溫。",
+    "summary": "今日共 48 則事件，焦點為輝達、蘋果、GCP相關動態：「Top Ten Auto IC Vendors In Q3」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
         "text": "Top Ten Auto IC Vendors In Q3（財報）",
         "level": "red"
       },
       {
-        "text": "Nvidia takes stake in L&amp;T's AI infrastructure unit LTN Compute（庫存、半導體/記憶體通用）",
+        "text": "Samsung Says General-Purpose DRAM Will Transition to DDR6 & LPDDR7 by 2030 Wh...（HBM、AI 記憶體、半導體/記憶體通用）",
         "level": "red"
       },
       {
-        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "text": "庫存話題出現 3 則，需持續關注供應鏈壓力。",
         "level": "yellow"
       }
     ]
