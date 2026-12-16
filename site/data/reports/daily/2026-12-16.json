@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:40:03.041627Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "qualcomm-2026-12-16-015",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Top Ten Auto IC Vendors In Q3",
+      "companies": [
+        "qualcomm",
+        "infineon",
+        "onsemi",
+        "intel",
+        "micron",
+        "ti"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/"
+    },
+    {
+      "rank": 2,
+      "event_id": "arm-2026-12-16-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Nvidia takes stake in L&amp;T's AI infrastructure unit LTN Compute",
+      "companies": [
+        "arm",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "nvidia"
+        ],
+        "suppliers": []
+      },
+      "topics": [
+        "inventory",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216PR200/nvidia-infrastructure-investment-subsidiary-capacity.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Altek plans first-quarter 2027 mass production of 3-axis gimbal camera",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216PD206/altek-camera-drones-business-production-2027.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "apple-2026-12-16-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "涉及 AI 伺服器"
+      ],
+      "title": "Apple ships first Houston-assembled Mac minis as US manufacturing push reaches consumer hardware",
+      "companies": [
+        "apple"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ai_server",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216VL204/apple-mac-mini-manufacturing-shipping-texas.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "google-2026-12-16-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Commentary: Huawei's smartphone comeback offers lessons in Nvidia geopolitics",
+      "companies": [
+        "google",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "google"
+        ],
+        "suppliers": [
+          "nvidia"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216PD212/huawei-smartphone-foldable-sales.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 10,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 4
+      },
+      {
+        "id": "apple",
+        "count": 2
+      },
+      {
+        "id": "intel",
+        "count": 2
+      },
+      {
+        "id": "google",
+        "count": 1
+      },
+      {
+        "id": "tsmc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 2
+      },
+      {
+        "id": "capacity",
+        "count": 2
+      },
+      {
+        "id": "ai_server",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 87,
+    "too_old": 73,
+    "gate1_blocked": 53,
+    "gate2_blocked": 37,
+    "passed": 60,
+    "pass_rate": "26.9%",
+    "gate2_block_rate": "16.6%",
+    "gate2_samples": [
+      "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "Apple Music introduces Selfie Sing",
+      "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "10 things to try with Siri AI",
+      "The redesigned Apple Health app is now available"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為輝達、蘋果、英特爾相關動態：「Top Ten Auto IC Vendors In Q3」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Top Ten Auto IC Vendors In Q3（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Nvidia takes stake in L&amp;T's AI infrastructure unit LTN Compute（庫存、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
