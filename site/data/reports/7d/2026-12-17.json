@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-17",
+  "date_range": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "generated_at": "2026-12-17T15:01:32.278513Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "micron-2026-12-11-006",
+      "date": "2026-12-11",
+      "title": "Unimicron lifts 2027 capex budget by half as November revenue jumps 71%",
+      "importance_score": 1.0
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "amd",
+      "company_b": "intel",
+      "co_mention_count": 5,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "samsung",
+      "company_b": "tsmc",
+      "co_mention_count": 5,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 125,
+      "last_week": 146,
+      "week_over_week_change": "-14%",
+      "sentiment_this_week": 0.07
+    },
+    "earnings": {
+      "this_week": 40,
+      "last_week": 28,
+      "week_over_week_change": "+43%",
+      "sentiment_this_week": 0.03
+    },
+    "capex": {
+      "this_week": 18,
+      "last_week": 20,
+      "week_over_week_change": "-10%",
+      "sentiment_this_week": 0.11
+    },
+    "capacity": {
+      "this_week": 23,
+      "last_week": 24,
+      "week_over_week_change": "-4%",
+      "sentiment_this_week": 0.09
+    },
+    "nand_price": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": -0.33
+    },
+    "ddr5": {
+      "this_week": 8,
+      "last_week": 9,
+      "week_over_week_change": "-11%",
+      "sentiment_this_week": 0.0
+    },
+    "ai_server": {
+      "this_week": 8,
+      "last_week": 9,
+      "week_over_week_change": "-11%",
+      "sentiment_this_week": 0.19
+    },
+    "guidance": {
+      "this_week": 4,
+      "last_week": 6,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": -0.1
+    },
+    "inventory": {
+      "this_week": 7,
+      "last_week": 13,
+      "week_over_week_change": "-46%",
+      "sentiment_this_week": 0.0
+    },
+    "hbm": {
+      "this_week": 6,
+      "last_week": 3,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.12
+    },
+    "shortage": {
+      "this_week": 5,
+      "last_week": 5,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "advanced_packaging": {
+      "this_week": 4,
+      "last_week": 4,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.32
+    },
+    "dram_price": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "ai_memory": {
+      "this_week": 4,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.44
+    },
+    "euv": {
+      "this_week": 3,
+      "last_week": 1,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nvidia": {
+      "event_count": 26,
+      "sentiment_avg": -0.01,
+      "rank": 1
+    },
+    "intel": {
+      "event_count": 18,
+      "sentiment_avg": -0.0,
+      "rank": 2
+    },
+    "micron": {
+      "event_count": 7,
+      "sentiment_avg": 0.22,
+      "rank": 7
+    },
+    "amd": {
+      "event_count": 10,
+      "sentiment_avg": 0.05,
+      "rank": 5
+    },
+    "samsung": {
+      "event_count": 15,
+      "sentiment_avg": 0.27,
+      "rank": 3
+    },
+    "tsmc": {
+      "event_count": 13,
+      "sentiment_avg": -0.0,
+      "rank": 4
+    },
+    "oracle": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 14
+    },
+    "hp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 18
+    },
+    "qualcomm": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 15
+    },
+    "google": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "aws": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 19
+    },
+    "microsoft": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 9
+    },
+    "broadcom": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 10
+    },
+    "skhynix": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "onsemi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 16
+    },
+    "apple": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 8
+    },
+    "arm": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "infineon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 20
+    },
+    "ti": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "dell": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 21
+    },
+    "meta": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 22
+    },
+    "supermicro": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 23
+    },
+    "asml": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 24
+    },
+    "screen": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 17
+    },
+    "lenovo": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 25
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 351,
+        "last": 296,
+        "change_pct": 18.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-11",
+      "event_count": 69,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 32,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 37,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 40,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 63,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 55,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 55,
+      "sentiment_avg": 0.03
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-11 ~ 2026-12-17）共 351 則事件，重點為「Unimicron lifts 2027 capex budget by half as No...」。戴爾情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "戴爾",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "輝達",
+        "reason": "本週出現 26 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "英特爾",
+        "reason": "本週出現 18 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
