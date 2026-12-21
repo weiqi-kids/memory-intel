@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:48:34.108497Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "samsung-2026-12-21-022",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "涉及 HBM",
+        "涉及產能",
+        "涉及先進封裝"
+      ],
+      "title": "Samsung's US HBM push stops short of DRAM fab",
+      "companies": [
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "capacity",
+        "capex",
+        "advanced_packaging",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-023",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能",
+        "涉及先進封裝"
+      ],
+      "title": "Lasertek eyes 30% revenue growth in 2027, CoWoS and TCV equipment orders gain momentum",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "capex",
+        "earnings",
+        "advanced_packaging",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "skhynix-2026-12-21-029",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及",
+        "涉及產能"
+      ],
+      "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
+      "companies": [
+        "skhynix",
+        "onsemi",
+        "intel",
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "skhynix-2026-12-21-034",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及價格",
+        "涉及財報"
+      ],
+      "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
+      "companies": [
+        "skhynix",
+        "intel",
+        "samsung"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "dram_price",
+        "earnings",
+        "guidance",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "nvidia-2026-12-21-046",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "涉及 HBM",
+        "涉及財報",
+        "涉及產能",
+        "涉及 AI 伺服器"
+      ],
+      "title": "Huawei’s Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300’s Memory Capacity",
+      "companies": [
+        "nvidia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "hbm",
+        "capacity",
+        "ai_server",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "advanced_packaging": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.3,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 40,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.15,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.17,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "hbm": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.4,
+      "sentiment_7d_avg": null
+    },
+    "dram_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "shortage": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "samsung",
+      "to": "skhynix",
+      "relation": "supplier_customer",
+      "co_mention_count": 3,
+      "topics": [
+        "dram_price",
+        "earnings",
+        "capacity",
+        "industry_general",
+        "capex",
+        "guidance"
+      ]
+    },
+    {
+      "from": "intel",
+      "to": "skhynix",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "dram_price",
+        "earnings",
+        "capacity",
+        "industry_general",
+        "guidance"
+      ]
+    },
+    {
+      "from": "intel",
+      "to": "samsung",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "dram_price",
+        "earnings",
+        "capacity",
+        "industry_general",
+        "guidance"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 58,
+    "sentiment_distribution": {
+      "positive": 13,
+      "neutral": 41,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 6
+      },
+      {
+        "id": "intel",
+        "count": 5
+      },
+      {
+        "id": "samsung",
+        "count": 4
+      },
+      {
+        "id": "micron",
+        "count": 3
+      },
+      {
+        "id": "amd",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 40
+      },
+      {
+        "id": "earnings",
+        "count": 14
+      },
+      {
+        "id": "capex",
+        "count": 10
+      },
+      {
+        "id": "advanced_packaging",
+        "count": 5
+      },
+      {
+        "id": "capacity",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 310,
+    "dup_title": 83,
+    "too_old": 68,
+    "gate1_blocked": 61,
+    "gate2_blocked": 40,
+    "passed": 58,
+    "pass_rate": "25.6%",
+    "gate2_block_rate": "17.6%",
+    "gate2_samples": [
+      "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "Watch the 2026 MLS Cup live on Apple TV",
+      "Apple Home Collection available starting today",
+      "Apple Music introduces Selfie Sing",
+      "Apple expands Siri AI to be even more helpful with 27.3 software updates"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 58 則事件，焦點為輝達、英特爾、三星相關動態：「Samsung's US HBM push stops short of DRAM fab」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Samsung's US HBM push stops short of DRAM fab（HBM、產能、資本支出、先進封裝、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "Lasertek eyes 30% revenue growth in 2027, CoWoS and TCV equipment orders gain...（產能、資本支出、財報、先進封裝、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

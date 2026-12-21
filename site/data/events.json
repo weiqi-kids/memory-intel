@@ -1,5 +1,1135 @@
 [
   {
+    "id": "unknown-2026-12-21-001",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+    "summary": "<p>How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.</p>\n<p>The post <a href=\"https://semiengineering.com/simulating-optimizing",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-002",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Foundry Technologies For AI-Driven Mobile Devices",
+    "summary": "<p>Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices.</p>\n<p>The post <a href=\"https://semiengi",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-003",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC",
+    "summary": "<p>Partitioning on-die transport for modern multi-core SoCs</p>\n<p>The post <a href=\"https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/\">Coherent vs. Non",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-004",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+    "summary": "\n\t\t\t\t\t\t<p>ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.</p>\n<p>",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-005",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Smarter Chip for A Clearer View Ahead",
+    "summary": "\n\t\t\t\t\t\t<p>SHENZHEN, China —The International IC &#38; Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened t",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-006",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+    "summary": "\n\t\t\t\t\t\t<p>The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium.</p>\n<p>The post <a href=\"https://www.eetimes.com/renesass-next-software-ac",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-007",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+    "summary": "\n                             OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model. \n                                          ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-21-008",
+    "date": "2026-12-21",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+    "summary": "\n                             Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check. \n             ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-009",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+    "summary": "\n                             China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduc",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-010",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
+    "summary": "\n                             Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining. ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-011",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+    "summary": "\n                             Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD. \n                                          ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-21-012",
+    "date": "2026-12-21",
+    "companies": [
+      "micron"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Micron says it holds zero strategic agreements with Chinese firms",
+    "summary": "\n                             Company chairperson and CEO Sanjay Mehrotra says that Micron only expects a single-digit percentage of its revenue to come from China. \n                                  ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-21-013",
+    "date": "2026-12-21",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "negative",
+    "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
+    "summary": "\n                             As CPUs get AI-specific accelerators, custom accelerators are gaining market share, and AI-assisted programming eases migration to different architectures, can positions ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kioxia-2026-12-21-014",
+    "date": "2026-12-21",
+    "companies": [
+      "kioxia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
+    "summary": "\n                             Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs. \n                                                         ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-21-015",
+    "date": "2026-12-21",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
+    "summary": "\n                             Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027. \n                    ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-21-016",
+    "date": "2026-12-21",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "ddr5"
+    ],
+    "impact": "neutral",
+    "title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately",
+    "summary": "\n                             Grab RAM for just $295 with the AMD Ryzen 7 9800X3D and an Asus X870E gaming motherboard in this Newegg combo bundle for $1,028.98 with a $205 discount. \n                ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-017",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Carolina county approves three new AI data centers despite its own ban",
+    "summary": "\n                             The ban has previously been described as ‘toothless.’ \n                                                                                                            ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-018",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. Senate passes overnight chip export control package targeting China",
+    "summary": "\n                             It seems that Congress is taking AI chip export controls in its own hands. \n                                                                                              ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-019",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "summary": "\n                             OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals. \n                                 ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-020",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Motherson to buy control of Ayala's IMI, eyeing entry into India's EMS market",
+    "summary": "India's Samvardhana Motherson International has agreed to acquire control of Philippine electronics manufacturer Integrated Micro-Electronics (IMI) from Ayala Corp., a deal the auto-parts giant says w",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL213/ems-market-electronics-manufacturing-price.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "infineon-2026-12-21-021",
+    "date": "2026-12-21",
+    "companies": [
+      "infineon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Infineon secures 200mm SiC epitaxial supply from Resonac in multi-year deal",
+    "summary": "Infineon Technologies has signed a new multi-year agreement with Japan's Resonac for 200-millimeter silicon carbide (SiC) epitaxial materials, extending a long-standing partnership as the German chipm",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL223/sic-resonac-infineon-200mm-materials.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-21-022",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "hbm",
+      "capacity",
+      "capex",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Samsung's US HBM push stops short of DRAM fab",
+    "summary": "Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-023",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "capex",
+      "earnings",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Lasertek eyes 30% revenue growth in 2027, CoWoS and TCV equipment orders gain momentum",
+    "summary": "Laser processing equipment supplier Lasertek Taiwan said strong capacity expansion demand from wafer fabs and semiconductor packaging and testing companies has extended its order visibility through th",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-024",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Padauk fast-charging MCU shipments fuel 2026 revenue record",
+    "summary": "Driven by rapid growth in rechargeable microcontroller unit (MCU) shipments, Padauk Technology expects its 2026 revenue to reach a record high. Its cumulative consolidated revenue for the first 11 mon",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD232/2026-revenue-growth-mcu-shipments.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-21-025",
+    "date": "2026-12-21",
+    "companies": [
+      "micron",
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Micron's US$9 billion Japan expansion strains local infrastructure",
+    "summary": "Micron Technology's JPY1.5 trillion (approx. US$9.3 billion) factory expansion in Hiroshima is driving up housing costs and worsening traffic congestion as Japan accelerates government-backed semicond",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-manufacturing-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-21-026",
+    "date": "2026-12-21",
+    "companies": [
+      "intel"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Smart robot alliance rallies 300 Taiwan firms for key modules, global partnerships",
+    "summary": "The Taiwan Intelligent Robotics Applications Alliance (TIRAA) was officially established on December 18, bringing together more than 300 Taiwan companies to develop key modules for smart robots and pu",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD230/taiwan-robot-alliance-development-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-027",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MA-tek to repatriate CNY80 million from Shanghai unit to fund high-end analysis equipment",
+    "summary": "Semiconductor testing and analysis firm MA-tek is stepping up investment in advanced analysis technology and its global lab network. The board of its subsidiary, MA-tek Technology Testing (Shanghai), ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD229/ma-tek-shanghai-testing-equipment-high-end.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amkor-2026-12-21-028",
+    "date": "2026-12-21",
+    "companies": [
+      "amkor"
+    ],
+    "topics": [
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips",
+    "summary": "Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end b",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-21-029",
+    "date": "2026-12-21",
+    "companies": [
+      "skhynix",
+      "onsemi",
+      "intel",
+      "samsung"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
+    "summary": "Samsung Electronics and SK Hynix are expected to spend a record of more than KRW120 trillion (approx. US$90 billion) on semiconductor facilities in 2026 as surging demand for artificial intelligence (",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-030",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Ledtech targets global food and beverage equipment market with cold-temperature lighting",
+    "summary": "Strong growth in its cold-temperature lighting business lifted LED packaging maker Ledtech's related revenue 66% year-over-year in January-November 2026. The company expects cold-temperature lighting ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261218PD226/ledtech-led-packaging-equipment-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-031",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Yuen Foong Yu turns paper mill wastewater into 24/7 baseload green power",
+    "summary": "Paper manufacturer Yuen Foong Yu (YFY) has converted the wastewater treatment technology from its core papermaking business into a green baseload power generation system capable of stable, round-the-c",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261218PD227/renewable-energy-capacity-electricity-plant-taiwan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "screen-2026-12-21-032",
+    "date": "2026-12-21",
+    "companies": [
+      "screen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Thailand to restart data center pipeline under new screening rules",
+    "summary": "Thailand is putting in place a screening system to restart a data center investment pipeline it froze in September, as prospective projects seeking more than 26,000MW of power test how much AI infrast",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL215/data-center-investment-government-infrastructure-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-033",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "inventory"
+    ],
+    "impact": "positive",
+    "title": "AI investment to underpin global growth, Taiwan's exports set to stay strong in 2027",
+    "summary": "Markets expect tighter US regulation of AI, and the business risks facing some AI companies have grown. Together, these factors have caused wide swings in financial markets and sent money into governm",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD224/taiwan-investment-2027-growth-regulation.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-21-034",
+    "date": "2026-12-21",
+    "companies": [
+      "skhynix",
+      "intel",
+      "samsung"
+    ],
+    "topics": [
+      "dram_price",
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
+    "summary": "Samsung Electronics and SK Hynix are projected to generate a combined operating profit of KRW1,072.9 trillion (approx. US$800 billion) in 2027 as artificial intelligence (AI) investment drives memory ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-035",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla's Terafab R&amp;D investment surges to US$8 billion",
+    "summary": "The estimated investment in Tesla's Terafab semiconductor research and development (R&amp;D) facility at Gigafactory Texas near Austin has surged 167%, from US$3 billion to US$8 billion, in less than ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221PD225/investment-tesla-texas-production-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-036",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs",
+    "summary": "Qatari telecom group Ooredoo has reportedly paused talks to buy a portfolio of Indonesian data centers from BDx Data Centers as new US export controls on advanced AI chips cause uncertainty over the r",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-037",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Taiwan Steel Group launches tech transformation across five growth areas",
+    "summary": "Moving beyond steel and materials manufacturing into AI and information and communications technology, Taiwan Steel Group (TSG) is focusing its technology transformation on optical communications, AI,",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261218PD213/taiwan-materials-technology-manufacturing-communications.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-038",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Compania Cervecerias Unidas: A Buy As Earnings Rise But Shares Haven't Yet",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979468-compania-cervecerias-unidas-a-buy-as-earnings-rise-but-shares-havent-yet?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-039",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ASP Isotopes Inc. (ASPI) Shareholder/Analyst Call Prepared Remarks Transcript",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979456-asp-isotopes-inc-aspi-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-040",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "positive",
+    "title": "CVS Health Vs. UnitedHealth: Why I'm Backing United Stock To Outperform In 2027",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979457-cvs-health-vs-unitedhealth-why-im-backing-united-stock-to-outperform-in-2027?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-041",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Allspring Ultra Short-Term Income Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979459-allspring-ultra-short-term-income-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-042",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Franklin California High Yield Municipal Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979453-franklin-california-high-yield-municipal-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-043",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Gabelli Convertible & Income Securities Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979448-gabelli-convertible-and-income-securities-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-044",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "dram_price",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "DDR5 Memory Prices In Germany Hit A Record 614% Of July 2025 Levels, Even As December Brought Only A 1.3% Rise",
+    "summary": "Despite some stability, the prices for most DDR5 kits are at around 6X compared to July 2025 in Germany. Latest German Memory Price Trend Reveals Some Stability in Consumer Memory Market, but DDR5 Rea",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/ddr5-memory-prices-in-germany-hit-a-record-614-of-july-2025-levels/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-21-045",
+    "date": "2026-12-21",
+    "companies": [
+      "nvidia",
+      "ti"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "MSI Adds RTX 3070 Ti Ventus 3X Plus And OC GPUs, Featuring A 30W Higher TDP Rating Than Existing Ventus 3X Variants",
+    "summary": "MSI has launched two new RTX 3070 Ti GPUs, featuring an identical design, but slightly higher clocks than existing variants. MSI Silently Launches GeForce RTX 3070 Ti Ventus 3X Plus and OC 8G Models W",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/msi-adds-rtx-3070-ti-ventus-3x-plus-and-oc-gpus/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-21-046",
+    "date": "2026-12-21",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "hbm",
+      "capacity",
+      "ai_server",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Huawei’s Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300’s Memory Capacity",
+    "summary": "Two members of Huawei’s Ascend 960 have been referenced inside the vLLM open-source inference framework, revealing specifications of the company’s upcoming AI accelerators. According to a previous rum",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-21-047",
+    "date": "2026-12-21",
+    "companies": [
+      "amd"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "AMD FSR 4 Mod Brings Up To 6X Multi-Frame Generation To Radeon RX 6000, RX 7000 & RX 9000 GPUs, No OptiScaler Required",
+    "summary": "While AMD has yet to officially roll out its multi-frame generation technology, an independent developer is already bringing machine-learning-powered Multi-Frame Generation (MFG) to three generations ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amd-fsr-4-mod-brings-up-to-6x-multi-frame-generation-to-radeon-rx-6000-rx-7000-rx-9000-gpus-no-optiscaler-required/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-21-048",
+    "date": "2026-12-21",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Halo and Warcraft Swap Formats for Their Next Adaptations — Halo Film and Warcraft TV Series (Produced by Fallout’s Jonathan Nolan) in the Works at Skydance",
+    "summary": "Microsoft's Xbox announced that it has extended its existing partnership with Skydance to adapt the Halo and Warcraft franchises into live-action film and TV series, respectively. The news was unveile",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/halo-movie-warcraft-tv-series-skydance-jonathan-nolan/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cxmt-2026-12-21-049",
+    "date": "2026-12-21",
+    "companies": [
+      "cxmt"
+    ],
+    "topics": [
+      "hbm",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
+    "summary": "China’s HBM manufacturers like CXMT were already facing difficulties in producing acceptable DRAM yields, and the latest decision from the U.S. is positioned to push its technological nemesis into a c",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-21-050",
+    "date": "2026-12-21",
+    "companies": [
+      "skhynix",
+      "nvidia",
+      "tsmc",
+      "samsung",
+      "micron"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips",
+    "summary": "Despite TSMC publicly maintaining that it will remain a pure wafer foundry and stay out of standard memory manufacturing, the foundry giant could be brewing something legendary behind closed doors. Th",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-21-051",
+    "date": "2026-12-21",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+    "summary": "Intel's Crescent Island D-Series GPUs have found big interest in the AI segment, as one customer alone has placed a multi-billion-dollar order. Intel Finds Early Success With Its Next Major Data Cente",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/intel-ceo-one-customer-has-committed-nearly-2-2-billion-to-crescent-island-gpus/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-052",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Extremely Lucky Buyer Grabs A 16GB DDR4 Desktop RAM Kit From GameStop For Just $6 As Clearance Sale Reduces Price From $59",
+    "summary": "Checking the clearance shelves at your local brick-and-mortar store can occasionally help you stumble upon an unbelievable PC hardware deal. With RAM prices having shot through the roof, one wouldn’t ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/16gb-ddr4-desktop-ram-gamestop-6-dollars-clearance/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-053",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "shortage",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "KLEVV CRAS V RGB 32 GB DDR5-6000 CL28 Memory Review: Exceptional Quality",
+    "summary": "In 2026, we live in the worst kind of memory crisis that the consumer market has ever faced. Some people call it the RAMmageddon, and others call it the RAMpocalypse. Whichever way you want to call it",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-21-054",
+    "date": "2026-12-21",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+    "summary": " Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-055",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+    "summary": " AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-056",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
+    "summary": "<p>Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: &#62;30V off-state breakdown voltage, high dri",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-057",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Thales Alenia studies HERAS satellite communications system for ESA",
+    "summary": "<p>Thales Alenia Space has been chosen by the European Space Agency (ESA) to conduct a study related to HERAS (High-altitude Elliptical Resilient Access satellite System). This is a satellite architec",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/thales-alenia-studies-heras-satellite-communications-for-esa-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-21-058",
+    "date": "2026-12-21",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "QoQ rise of 81% for top 10 fabless companies",
+    "summary": "<p>Q3 revenue of the top 10 fabless IC design houses grew 81% to $168.57bn, says TrendForce. Nvidia saw revenue grow 104% to $109.08bn, bringing its share of the top 10 [&#8230;]</p>\n<p>The post <a hr",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "amd-2026-12-20-001",
     "date": "2026-12-20",
     "companies": [
