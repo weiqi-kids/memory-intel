@@ -1,5 +1,807 @@
 [
   {
+    "id": "unknown-2026-12-23-001",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+    "summary": "<p>Accelerating inverse lithography and curvilinear retargeting at advanced nodes.</p>\n<p>The post <a href=\"https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/\">Mo",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-002",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+    "summary": "<p>Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk ",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-003",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Blog Review: Dec. 23",
+    "summary": "<p>Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.</p>\n<p>The post <a href=\"https://semiengineering.com/blog-review-dec-23-2/\">Bl",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/blog-review-dec-23-2/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-004",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+    "summary": "\n\t\t\t\t\t\t<p>Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.</p>\n<p>The post <a href=\"https://www.eetimes.com/canada-fabric-fund",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-23-005",
+    "date": "2026-12-23",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+    "summary": "\n                             How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs. \n                     ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-23-006",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+    "summary": "\n                             Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sha",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-007",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US  — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
+    "summary": "\n                             Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a g",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kioxia-2026-12-23-008",
+    "date": "2026-12-23",
+    "companies": [
+      "kioxia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
+    "summary": "\n                             Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory. \n                                            ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-23-009",
+    "date": "2026-12-23",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+    "summary": "\n                             Best Buy bundle gets you started on a powerful new gaming PC for $849 \n                                                                                                   ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-010",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "ai_server",
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+    "summary": "\n                             Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-23-011",
+    "date": "2026-12-23",
+    "companies": [
+      "intel"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+    "summary": "\n                             Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Proper",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-012",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+    "summary": "\n                             There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies i",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-013",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+    "summary": "South Korean semiconductor equipment exports to China are rising even as proposed US export controls threaten future orders and after-sales revenue, and Chinese equipment manufacturers gain ground in ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-23-014",
+    "date": "2026-12-23",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japan accelerates physical AI infrastructure as Noetra set to win support to buy Nvidia GPUs",
+    "summary": "Japan plans to allocate JPY857.7 billion (approx. US$5.3 billion) in its fiscal 2027 budget proposal to support domestic AI model developer Noetra, including its purchase of Nvidia GPUs, as the compan",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-015",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+    "summary": "King Yuan Electronics Co. (KYEC) has approved a consolidated capital expenditure budget of NT$39.2 billion for 2027, down more than 20% from NT$50 billion in 2026. The Taiwan parent company will accou",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-016",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mexico seeks to reclassify server parts as Taiwanese exports to the US",
+    "summary": "Mexico has proposed that Taiwan officials and manufacturers change how AI chips and server components are declared, so a large portion of their value would no longer count toward Mexico's exports to t",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD220/mexico-taiwan-ai-server-chips-exports-trade-deficit.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-23-017",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [
+      "hbm",
+      "capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung targets HBM lead, foundry profit in 2027",
+    "summary": "Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semicondu",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-018",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Three-way squeeze could shift AI data center expansion from large to small, sources say",
+    "summary": "Construction of large AI data centers ranging from 50MW to 200MW is likely to slow significantly over the next two years, in what could become a difficult-to-reverse structural trend, according to sup",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD215/data-data-center-financing-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-23-019",
+    "date": "2026-12-23",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
+    "summary": "The US Department of Defense (DOD) has selected six companies, including Intel Federal, SkyWater Technology, and HRL Laboratories, for its Rapid Assured Access (R2A) contract. The contract will help t",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-23-020",
+    "date": "2026-12-23",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one",
+    "summary": "Electricity now helps decide how fast AI data centers can bring computing capacity online. Once treated as supporting infrastructure, power and energy have become a strategic business in their own rig",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-021",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "negative",
+    "title": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet",
+    "summary": "Sensor manufacturer Finetek revealed that orders for AI server liquid cooling sensors from Taiwanese original design manufacturers (ODMs) and system manufacturers have remained subdued. In contrast, d",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-022",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Column: Making passive components in silicon",
+    "summary": "The common picture of a semiconductor is a transistor built on a silicon chip. Apart from amplifying signals, transistors mainly serve as switches, indicating states and controlling logic operations.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261222PD208/silicon-passive-transistor-gpu-packaging.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-23-023",
+    "date": "2026-12-23",
+    "companies": [
+      "micron",
+      "samsung",
+      "skhynix"
+    ],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
+    "summary": "US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging fa",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-024",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "positive",
+    "title": "Led by ICT, electronic components, Taiwan's exports set to top US$1 trillion for the first time in 2027",
+    "summary": "CRIF China Credit Information Service said in a forecast released on December 22 that Taiwan's total exports could pass the US$1 trillion mark in 2027. The key driver, it said, is a stepwise rotation ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223PD218/exports-taiwan-2027-electronic-components-growth.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cxmt-2026-12-23-025",
+    "date": "2026-12-23",
+    "companies": [
+      "cxmt"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CXMT is spending its DRAM windfall on chip supply chain to last beyond current boom",
+    "summary": "CXMT, China's largest DRAM maker, is using the memory boom to buy its way deeper into the country's chip supply chain. In December alone, it committed more than CNY3 billion (approx. US$450 million) t",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-23-026",
+    "date": "2026-12-23",
+    "companies": [
+      "intel",
+      "samsung",
+      "broadcom",
+      "tsmc"
+    ],
+    "topics": [
+      "capacity",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+    "summary": "Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "micron-2026-12-23-027",
+    "date": "2026-12-23",
+    "companies": [
+      "micron"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade)",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979962-micron-the-memory-rally-has-more-fuel-in-2027-dont-miss-out-upgrade?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-028",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tilray: The EBITDA Shareholders Don't Get To Keep - Sell",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979959-tilray-ebitda-shareholders-do-not-get-to-keep?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-029",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "ServiceNow: AI Unlocks Revenue Growth",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979957-servicenow-ai-unlocks-revenue-growth?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-030",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The New AI Chip Bill Just Saved The Memory Bulls' Christmas",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979953-the-new-ai-chip-bill-just-saved-the-memory-bulls-christmas?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-031",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Corsair Gaming: Transitory Memory Boost Hides Worries (Rating Downgrade)",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979944-corsair-gaming-transitory-memory-boost-hides-worries-rating-downgrade?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-032",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Special Dividend And Stock Buybacks Signal Optimism At Capitol Federal Financial",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979943-special-dividend-and-stock-buybacks-signal-optimism-at-capitol-federal-financial?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-033",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "BNY Mellon Research Growth Fund Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4979942-bny-mellon-research-growth-fund-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-034",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Best Buy Allegedly Shipped $2,700 ASUS ROG Zephyrus G16 In Loose, Unprotective Packaging, With The Gaming Laptop Still Logged Under Someone’s Demo Profile",
+    "summary": "A $2,700 gaming laptop purchase would typically be accompanied by heaps of protective layers because it’s not every day that you’re daily driving a premium machine like an ASUS ROG Zephyrus G16. Unfor",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/best-buy-ships-2700-asus-rog-zephyrus-g16-in-loose-packaging/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-23-035",
+    "date": "2026-12-23",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Carnegie Mellon’s FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI’s Skydive",
+    "summary": "The eminently flexible Qwen4-35B AI model has just gained another significant use case, courtesy of researchers at Carnegie Mellon University (CMU), who've managed to turn the versatile model into a r",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-23-036",
+    "date": "2026-12-23",
+    "companies": [
+      "amd",
+      "nvidia"
+    ],
+    "topics": [
+      "ai_memory",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks",
+    "summary": "Given the rapidly growing complexity of AI models, cramming more DIMMs into a single server isn't enough anymore. To dismantle this bottleneck, AMD and South Korea-based Panmnesia are now teaming up t",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-037",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "positive",
+    "title": "Final Fantasy VII Revelation Open-World Markers and Exploration Guidance Have Been Toned Down, as Square Enix Listened to Gamescom 2026 Feedback",
+    "summary": "Final Fantasy VII Revelation's open-world exploration will be significantly improved over Final Fantasy VII Rebirth's. Not only will players have plenty of freedom exploring the game's massive world, ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-23-038",
+    "date": "2026-12-23",
+    "companies": [
+      "amd"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GIGABYTE Teases AMD “Next-Gen” Ryzen AI Processor-Powered AORUS Master Laptop Ahead Of CES 2027 Debut",
+    "summary": "The company has announced that its next-generation AORUS Master laptop will be unveiled on January 5, 2027, bringing the power of Zen 6 to the table. GIGABYTE Shows Off New AORUS Master Laptop, Featur",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/gigabyte-teases-amd-next-gen-ryzen-ai-processor-powered-aorus-master-laptop/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "infineon-2026-12-23-039",
+    "date": "2026-12-23",
+    "companies": [
+      "infineon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Infineon secures 200mm SiC supply",
+    "summary": "<p>Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon&#8217;s transition to 200mm SiC manufacturing. “Silicon carbide",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "marvell-2026-12-23-040",
+    "date": "2026-12-23",
+    "companies": [
+      "marvell"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Upgraded PQC certification for Marvell module",
+    "summary": "<p>The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorith",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hp-2026-12-23-041",
+    "date": "2026-12-23",
+    "companies": [
+      "hp",
+      "lenovo",
+      "dell",
+      "apple",
+      "microsoft",
+      "samsung"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Top Ten PC  Vendors In Q3",
+    "summary": "<p>Thanks to AGS Devices for this one &#8211; the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei</p>\n<p>The post <a href=\"https://www.electron",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -964,6 +1766,213 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/q3-vendor-server-revenue-hits-record-227-6bn-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-052",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Solving Supply Chain Challenges",
+    "summary": "\n\t\t\t\t\t\t<p>Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity.</p>\n<p>The post <a href=\"https://www.eetimes.com/s",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/solving-supply-chain-challenges/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-053",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+    "summary": "\n\t\t\t\t\t\t<p>Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.</p>\n<p>The post <a href=\"https://www.eetimes.com/wol",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-054",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "shortage",
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Longsys fights memory shortages with new LPDIMM form factor",
+    "summary": "\n                             Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience of SODIMM with the performance of low-power memory. \n                ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-055",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "ddr5",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
+    "summary": "\n                             Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform. \n                                               ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-22-056",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Samsung Preps A 5200-Nit QD-OLED Panel Featuring Its Next-Gen “Nano Gap” Technology Along With The World’s First 83-Inch Designs",
+    "summary": "Samsung's new Nano Gap technology enters mass production in January, bringing up to 5200 nits of brightness &#38; the world's first 83\" QD-OLED designs. Samsung Display QD-OLED Panels Get Bigger &#38;",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-057",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "capex"
+    ],
+    "impact": "positive",
+    "title": "Fable – Everything We Know About the Open-World Reboot RPG Where You Can Romance or Kill Any Adult NPC, Launching February 23 on PC, PS5, Xbox",
+    "summary": "Fable may not be a household name anymore in the fantasy Western RPG genre, having long been surpassed in popularity by the likes of Elder Scrolls, Dragon Age, and The Witcher, but it still sparks a c",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-22-058",
+    "date": "2026-12-22",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Qualcomm’s Latest Adreno Driver Version 32.0.187.1 Addresses Crippled LLM Speeds, One Test On 30B AI Model Saw An Astounding 350% Token Generation Boost",
+    "summary": "The latest Adreno 32.0.187.1 driver is the result of Qualcomm backtracking over its previous release that substantially degraded LLM performance. Thankfully, the San Diego firm has bounced back with t",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-22-059",
+    "date": "2026-12-22",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [
+      "dram_price",
+      "shortage",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements",
+    "summary": "Amid the ongoing DRAM shortage and skyrocketing memory prices, Microsoft is preparing another round of performance and memory usage optimizations for Windows 11, with Insider testing scheduled to begi",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "qualcomm-2026-12-22-060",
+    "date": "2026-12-22",
+    "companies": [
+      "qualcomm"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "LLMs Running On Calculators Is Possible As Developer Shows A 155K-Parameter Model With Multi-Turn Chat Support Working Natively On A Casio Graphing Unit",
+    "summary": "The pace at which LLMs are expanding to a multitude of devices, Qualcomm CEO Cristiano Amon’s claim that smartphones running 100B AI models by 2028 could be a possibility. Case in point is USTM-1, a t",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/155k-parameter-llm-runs-on-casio-calculator/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-061",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+    "summary": " Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-062",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Memory-centric design helps AI data centers work smarter, not harder",
+    "summary": " <span data-lab-font_weight_desktop=\"font-weight-bold\" class=\"font-weight-bold m-font-weight-bold\">PARTNER CONTENT:</span> A new center of gravity ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
         "type": "rss"
       }
     ]
