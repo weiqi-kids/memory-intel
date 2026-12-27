@@ -1,5 +1,276 @@
 [
   {
+    "id": "aws-2026-12-27-001",
+    "date": "2026-12-27",
+    "companies": [
+      "aws",
+      "nvidia"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+    "summary": "\n                             Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others. \n                                                 ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-27-002",
+    "date": "2026-12-27",
+    "companies": [
+      "amd",
+      "intel",
+      "nvidia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+    "summary": "\n                             The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs. \n                                      ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-003",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+    "summary": "\n                             MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs. \n                                                  ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-004",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+    "summary": "\n                             Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading \n  ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-27-005",
+    "date": "2026-12-27",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+    "summary": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Gala",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-27-006",
+    "date": "2026-12-27",
+    "companies": [
+      "intel",
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Analysis: Musk can't quit Nvidia yet, but that cuts both ways",
+    "summary": "Rapid advancements in artificial intelligence (AI) have catalyzed technological growth across industries while giving rise to a complex network of industrial alliances. Yet the competing ambitions for",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-alliance-commercial-spacex.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-27-007",
+    "date": "2026-12-27",
+    "companies": [
+      "intel"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
+    "summary": "Tesla Taiwan announced on December 24, 2026, that it will officially use \"Tesla Intelligent Assisted Driving\" as the system's name in Taiwan, following its renaming in Europe as Tesla Assisted Driving",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-008",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
+    "summary": "The adoption of post-quantum cryptography (PQC) is accelerating, particularly in the European and US markets.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-009",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Analyst Connect December 2026: Earnings Previews Vs. Reviews",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4980228-analyst-connect-december-2026-earnings-previews-vs-reviews?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "apple-2026-12-27-010",
+    "date": "2026-12-27",
+    "companies": [
+      "apple"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Apple's Next Earnings Cycle Could Surprise Wall Street",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4980462-apples-next-earnings-cycle-could-surprise-wall-street?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-011",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "neutral",
+    "title": "FLEXTAILGEAR MB200 Cordless Electric Air Duster Drops 33 Percent To $39.99 On Amazon, Packing A 110,000 RPM Motor And A 5,000mAh Battery",
+    "summary": "Disposable compressed air cans add up quickly to your financial total if you regularly clean out gaming PCs, mechanical keyboards, car interiors, and more, making a rechargeable electric duster a much",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-27-012",
+    "date": "2026-12-27",
+    "companies": [
+      "skhynix"
+    ],
+    "topics": [
+      "hbm",
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
+    "summary": "SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design Firs",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dell-2026-12-27-013",
+    "date": "2026-12-27",
+    "companies": [
+      "dell"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alienware Gaming Laptop Replacement Arrived With A Bent Rear Corner And Split Chassis, Despite Customer Having “Dell’s Highest-Tier Premium Warranty”",
+    "summary": "Dell’s Alienware gaming laptops aren’t the competitively priced machines we were used to seeing from the competition, that is, until the DRAM crisis&#160;kicked in and ruined the consumer market. This",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-2026-12-27-014",
+    "date": "2026-12-27",
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+    "summary": " Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong ",
+    "sources": [
+      {
+        "name": "theregister",
+        "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-26-001",
     "date": "2026-12-26",
     "companies": [],
@@ -208,6 +479,47 @@
       {
         "name": "wccftech",
         "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-26-012",
+    "date": "2026-12-26",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "ddr5"
+    ],
+    "impact": "neutral",
+    "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
+    "summary": "\n                             Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E mother",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-26-013",
+    "date": "2026-12-26",
+    "companies": [
+      "amd",
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "XMG NEO 16 (M26) Laptop Review: Enthusiast Mobile Platform With Fully Tunable Ultra 9 290HX Plus CPU, RTX 5080 GPU, & Liquid-Cooled “Oasis” Goodness",
+    "summary": "This year, Intel introduced its upgraded Arrow Lake-HX Plus lineup, featuring the flagship 290HX Plus CPU. This chip is a premium offering that builds upon the existing lineups, &#38; manufacturers ha",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review/",
         "type": "rss"
       }
     ]
