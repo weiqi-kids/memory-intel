@@ -1,5 +1,728 @@
 [
   {
+    "id": "unknown-2026-12-30-001",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+    "summary": "<p>Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027.</p>\n<p>The post <a href=\"https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-002",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+    "summary": "\n                             Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application. \n                                      ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+    "summary": "\n                             Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required. \n                        ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "broadcom-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [
+      "broadcom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
+    "summary": "\n                             Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU. \n                                                                                   ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-005",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
+    "summary": "\n                             A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-30-006",
+    "date": "2026-12-30",
+    "companies": [
+      "intel"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Global robot sales to hit 1.4 billion by 2050, driving over 100-fold growth in key component demand",
+    "summary": "The accelerating integration of artificial intelligence (AI) into physical robots is opening new growth opportunities across the hardware supply chain.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230PD217/demand-robot-growth-component-sales.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "skhynix-2026-12-30-007",
+    "date": "2026-12-30",
+    "companies": [
+      "skhynix",
+      "intel"
+    ],
+    "topics": [
+      "capacity",
+      "capex",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "SK Hynix moves ahead with second Yongin fab",
+    "summary": "SK Hynix has awarded a KRW321.3 billion (approx. US$241 million) infrastructure contract for its second semiconductor fab in Yongin, South Korea, ahead of a planned groundbreaking in July 2027. The me",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-30-008",
+    "date": "2026-12-30",
+    "companies": [
+      "tsmc",
+      "amkor",
+      "ase"
+    ],
+    "topics": [
+      "capacity",
+      "ai_server",
+      "advanced_packaging",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+    "summary": "This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS custom",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230RS400/tsmc-high-end-packaging-capacity-2027.html?chid=2",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-30-009",
+    "date": "2026-12-30",
+    "companies": [
+      "tsmc",
+      "intel",
+      "nvidia",
+      "google"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Google could match Nvidia's AI chip output in 2027",
+    "summary": "Google expects its artificial intelligence (AI) chip production at contract manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), to roughly match Nvidia's in 2027 as it expands ",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-010",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Global small- and medium-sized TFT LCD shipment forecast, 2027 and beyond",
+    "summary": "This report examines the factors affecting global small- and medium-sized TFT LCD panel shipments<br>over the next five years, including supply and demand factors and the impact of emerging display<br",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261229RS400/tft-lcd-shipments-digitimes-lcd-panel.html?chid=2",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-011",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Smartphone market in deep freeze, but refurbished phones set to keep growing in 2027",
+    "summary": "Sales of used and refurbished phones keep growing. Counterpoint Research estimates that global refurbished smartphone shipments grew 13% in 2026 from 2025, the highest in recent years. The refurbished",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230PD223/refurbished-shipments-2027-market-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-012",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "ai_server",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jochu bets on AI server racks to drive 2027 growth",
+    "summary": "Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnish",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-013",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Synic targets profit recovery as South Korean brand prepares to adopt new RFIC in 2Q27",
+    "summary": "Taiwanese wireless audio IC design firm Syncomm Technology (Synic) held an investor conference on December 28 and set a return to profitability as its 2027 operating target. The company's new radio-fr",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261229PD223/wireless-audio-ic-design-brand-recovery.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-30-014",
+    "date": "2026-12-30",
+    "companies": [
+      "intel"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan turns to on-site power, storage and energy savings as AI lifts demand",
+    "summary": "Taiwan's Energy Administration will promote energy conservation, self-generated distributed power and energy storage to keep energy supply from falling behind industrial demand, as the artificial inte",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230PD229/electricity-industrial-demand-taiwan-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-015",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "India's chip packaging push faces risk of limited capacity for new customers in 2027",
+    "summary": "Some of India's emerging semiconductor packaging facilities risk committing much of their initial production capacity to strategic partners, potentially limiting their ability to attract new internati",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL213/india-packaging-capacity-production-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-016",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
+    "summary": "Hanmi Semiconductor has completed development of its second-generation hybrid bonder and is preparing to supply the equipment to a global memory chipmaker for testing, South Korean media outlet <em>FE",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung-2026-12-30-017",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Display teams with Everysight on OLEDoS displays for AR glasses",
+    "summary": "Samsung Display has signed a memorandum of understanding (MOU) with augmented reality glasses specialist Everysight to jointly develop and market displays for AR glasses, <em>The Elec</em> reported. T",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL215/sdc-oledos-ar-glasses-market-ar.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-30-018",
+    "date": "2026-12-30",
+    "companies": [
+      "intel",
+      "oracle",
+      "broadcom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+    "summary": "Broadcom has agreed to lend Oracle up to US$15.7 billion to purchase OpenAI's custom artificial intelligence (AI) chips, marking the first financing deal for the ChatGPT developer's own processors, <e",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cxmt-2026-12-30-019",
+    "date": "2026-12-30",
+    "companies": [
+      "cxmt"
+    ],
+    "topics": [
+      "hbm",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Commentary: CXMT's Pentagon reprieve is no US-China chip thaw",
+    "summary": "<p class=\"P1\" data-lfile-copied-in=\"14c195b5\" data-lfile-drawn-in=\"14c195b5\" data-lfile-clip=\"a51dcf090e8b937ee088b5da3a67c4bf\" data-pm-slice=\"1 1 []\">A court ruling took China's biggest DRAM maker of",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230VL203/cxmt-dram-hesai-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-020",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
+    "summary": "Techman Robot is strengthening its cybersecurity on three fronts as semiconductor and defense customers begin requesting recognized security certifications, the company said.",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-30-021",
+    "date": "2026-12-30",
+    "companies": [
+      "intel",
+      "tokyo_electron"
+    ],
+    "topics": [
+      "capacity",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand",
+    "summary": "Artificial intelligence (AI) is driving semiconductor chips toward greater sophistication and increasing testing requirements, prompting Japanese semiconductor equipment manufacturers to accelerate wa",
+    "sources": [
+      {
+        "name": "digitimes_daily",
+        "url": "https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-022",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Shift4 Is Borrowing To Buy Back Its Own Stock",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4981110-shift4-is-borrowing-to-buy-back-its-own-stock?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-023",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Rithm Capital's Sector Comparative Analysis - Part 2 (Includes Q1 + Q2 2027 Dividend Projection)",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4981109-rithm-capital-sector-comparative-analysis-q1-plus-q2-2027-dividend-projection?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-024",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Janus Henderson Global Sustainable Equity (ADR) Managed Account Q3 2026 Portfolio Update",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4981121-janus-henderson-global-sustainable-equity-adr-managed-account-q3-2026-portfolio-update?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-025",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "nand_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sandisk: Rising DRAM Costs Are Less Of A Threat Than Falling NAND Prices",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4981086-sandisk-rising-dram-costs-are-less-of-a-threat-than-falling-nand-prices?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-026",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Janus Henderson Global Sustainable Equity (ADR) Managed Account Q3 2026 Commentary",
+    "summary": "",
+    "sources": [
+      {
+        "name": "seeking_alpha",
+        "url": "https://seekingalpha.com/article/4981118-janus-henderson-global-sustainable-equity-adr-managed-account-q3-2026-commentary?source=feed_all_articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amd-2026-12-30-027",
+    "date": "2026-12-30",
+    "companies": [
+      "amd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version",
+    "summary": "The development of the PlayStation 6 chip is reportedly at an advanced stage, as user SixPie on the AnandTech forums discovered in AMD's upcoming Alpha Trion (RDNA 5) Windows drivers on December 29, 2",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/playstation-6-chip-b0-revision-major-step/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-30-028",
+    "date": "2026-12-30",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+    "summary": "Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GP",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tsmc-2026-12-30-029",
+    "date": "2026-12-30",
+    "companies": [
+      "tsmc"
+    ],
+    "topics": [
+      "capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+    "summary": "TSMC’s ability to keep up with demand while also introducing advanced architectures and packaging technologies to fulfill the requirements of a myriad of customers has propelled the company into a dom",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-030",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "FromSoftware’s Elden Ring Fan Expansion The Long Night Opens 4 New Realms Including Lothric, as Dark Souls Bosses Return Alongside Nightreign’s Nightlords",
+    "summary": "A massive fan-made Elden Ring PC expansion and overhaul called Elden Ring: The Long Night launched in early access on December 29, 2026, bringing over features and mechanics from Elden Ring Nightreign",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/fromsoftware-elden-ring-expansion-the-long-night-dark-souls-nightreign/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-30-031",
+    "date": "2026-12-30",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIA Patents AI-Controlled Swiveling Coolant Nozzles To Snipe Hotspots That Liquid Baths Miss, Preventing Server Meltdowns",
+    "summary": "Standard immersion cooling has a huge drawback: stationary dielectric liquid is a lot less adept at removing heat from AI servers, especially for smaller server components that lack dedicated cold pla",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-30-032",
+    "date": "2026-12-30",
+    "companies": [
+      "nvidia",
+      "ti"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Moore Threads MTT S180 Disappoints In 3DMark Speed Way Benchmark, Performs Way Below NVIDIA’s RTX 5080, Results On Par With An RTX 4060 Ti",
+    "summary": "China’s Moore Threads unveiled the MTT S180&#160;yesterday with a whopping 96GB of VRAM, with the company claiming that the GPU could deliver 7x better performance than NVIDIA’s RTX 5080&#160;in local",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intel-2026-12-30-033",
+    "date": "2026-12-30",
+    "companies": [
+      "intel",
+      "meta"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Meta’s AI Chief Alexandr Wang Was Caught Calling Humans “Retards” In Leaked Audio; Issues Apology By Saying The Remarks Were “Totally Dumb And Wrong”",
+    "summary": "Alexandr Wang, the 29-year-old executive spearheading Meta’s AI division, has issued a public apology after leaked audio from a private event surfaced, capturing Wang making distasteful remarks about ",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-034",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Moore Threads presents ICs for AI training and inference",
+    "summary": "<p>Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips &#8211; the MTT S6000 for AI model training [&#8230;]</p>\n<p>The post <a href",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-035",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Italy passes on AI",
+    "summary": "<p>Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable. The consortium involved, [&#8230;]</p>\n<p",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-036",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash",
+    "summary": "<p>Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will [&#8230;",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-037",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Top Ten CEOs 2026",
+    "summary": "<p>The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery</p>\n<p>The post <a href=\"https://www",
+    "sources": [
+      {
+        "name": "electronicsweekly",
+        "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [],
@@ -734,6 +1457,126 @@
       {
         "name": "electronicsweekly",
         "url": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "google-2026-12-29-039",
+    "date": "2026-12-29",
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2",
+    "sources": []
+  },
+  {
+    "id": "google-2026-12-29-040",
+    "date": "2026-12-29",
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026",
+    "sources": []
+  },
+  {
+    "id": "nvidia-2026-12-29-041",
+    "date": "2026-12-29",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+    "summary": "\n                             SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting othe",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-042",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "ai_server",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
+    "summary": "\n                             Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance a",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-043",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles",
+    "summary": "\n                             Widespread reports of PS3 error 80010514 may be related to a latent manufacturing flaw in early game pressings. Some games released before 2010 fail to run even when in s",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-044",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
+    "summary": "\n                             Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor. \n                      ",
+    "sources": [
+      {
+        "name": "toms_hardware",
+        "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-2026-12-29-045",
+    "date": "2026-12-29",
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A 33x Efficiency Gain Without NVIDIA’s CUDA Chokehold: A New ‘GPNPU’ Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL",
+    "summary": "A trio of South Korean fabless semiconductor firms are taking on the mantle of David to NVIDIA's Goliath, with plans to challenge the CUDA ecosystem using a novel 'GPNPU' AI chip for edge workloads th",
+    "sources": [
+      {
+        "name": "wccftech",
+        "url": "https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/",
         "type": "rss"
       }
     ]
