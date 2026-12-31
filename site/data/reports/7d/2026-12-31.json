@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-31",
+  "date_range": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "generated_at": "2026-12-31T16:14:55.595568Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "tsmc-2026-12-25-011",
+      "date": "2026-12-25",
+      "title": "TSMC widens foundry lead as AI boom lifts rivals",
+      "importance_score": 1.0
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "inventory",
+      "subject_type": "topic",
+      "this_week_sentiment": -0.21,
+      "last_week_sentiment": 0.2,
+      "delta": -0.41,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "intel",
+      "company_b": "nvidia",
+      "co_mention_count": 9,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 131,
+      "last_week": 174,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.07
+    },
+    "ddr5": {
+      "this_week": 3,
+      "last_week": 9,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.25
+    },
+    "dram_price": {
+      "this_week": 1,
+      "last_week": 7,
+      "week_over_week_change": "-86%",
+      "sentiment_this_week": -0.5
+    },
+    "capex": {
+      "this_week": 12,
+      "last_week": 25,
+      "week_over_week_change": "-52%",
+      "sentiment_this_week": 0.1
+    },
+    "earnings": {
+      "this_week": 26,
+      "last_week": 49,
+      "week_over_week_change": "-47%",
+      "sentiment_this_week": -0.04
+    },
+    "guidance": {
+      "this_week": 5,
+      "last_week": 15,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": -0.15
+    },
+    "inventory": {
+      "this_week": 11,
+      "last_week": 13,
+      "week_over_week_change": "-15%",
+      "sentiment_this_week": -0.21
+    },
+    "hbm": {
+      "this_week": 12,
+      "last_week": 14,
+      "week_over_week_change": "-14%",
+      "sentiment_this_week": -0.04
+    },
+    "capacity": {
+      "this_week": 19,
+      "last_week": 25,
+      "week_over_week_change": "-24%",
+      "sentiment_this_week": 0.05
+    },
+    "ai_server": {
+      "this_week": 13,
+      "last_week": 21,
+      "week_over_week_change": "-38%",
+      "sentiment_this_week": 0.21
+    },
+    "euv": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "shortage": {
+      "this_week": 3,
+      "last_week": 5,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": -0.08
+    },
+    "nand_price": {
+      "this_week": 3,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.08
+    },
+    "advanced_packaging": {
+      "this_week": 2,
+      "last_week": 8,
+      "week_over_week_change": "-75%",
+      "sentiment_this_week": 0.5
+    }
+  },
+  "company_7d_summary": {
+    "amd": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "microsoft": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "tsmc": {
+      "event_count": 5,
+      "sentiment_avg": 0.45,
+      "rank": 6
+    },
+    "intel": {
+      "event_count": 33,
+      "sentiment_avg": 0.19,
+      "rank": 1
+    },
+    "broadcom": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "samsung": {
+      "event_count": 12,
+      "sentiment_avg": 0.12,
+      "rank": 3
+    },
+    "skhynix": {
+      "event_count": 11,
+      "sentiment_avg": 0.09,
+      "rank": 4
+    },
+    "micron": {
+      "event_count": 3,
+      "sentiment_avg": 0.33,
+      "rank": 10
+    },
+    "ti": {
+      "event_count": 2,
+      "sentiment_avg": 0.5,
+      "rank": 11
+    },
+    "nvidia": {
+      "event_count": 29,
+      "sentiment_avg": 0.08,
+      "rank": 2
+    },
+    "aws": {
+      "event_count": 2,
+      "sentiment_avg": 0.38,
+      "rank": 12
+    },
+    "apple": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 19
+    },
+    "dell": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "cxmt": {
+      "event_count": 4,
+      "sentiment_avg": -0.12,
+      "rank": 8
+    },
+    "arm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 20
+    },
+    "qualcomm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 21
+    },
+    "cadence": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 22
+    },
+    "meta": {
+      "event_count": 2,
+      "sentiment_avg": 0.75,
+      "rank": 14
+    },
+    "ase": {
+      "event_count": 2,
+      "sentiment_avg": 0.5,
+      "rank": 15
+    },
+    "amkor": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 23
+    },
+    "google": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 16
+    },
+    "oracle": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 24
+    },
+    "tokyo_electron": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 25
+    },
+    "supermicro": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 17
+    },
+    "onsemi": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 26
+    },
+    "asml": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 27
+    },
+    "screen": {
+      "event_count": 2,
+      "sentiment_avg": 0.75,
+      "rank": 18
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 213,
+        "last": 321,
+        "change_pct": -33.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-25",
+      "event_count": 23,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 13,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 14,
+      "sentiment_avg": -0.07
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 45,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 45,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 39,
+      "sentiment_avg": 0.14
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 34,
+      "sentiment_avg": 0.09
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-25 ~ 2026-12-31）共 213 則事件，重點為「TSMC widens foundry lead as AI boom lifts rivals」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "ON Semi",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "艾司摩爾",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "超微",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

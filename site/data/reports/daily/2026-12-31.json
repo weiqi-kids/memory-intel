@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:14:55.471315Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "skhynix-2026-12-31-001",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及 HBM",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Chip Industry Two Weeks In Review",
+      "companies": [
+        "skhynix",
+        "google",
+        "intel",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "google",
+          "nvidia"
+        ],
+        "suppliers": [
+          "skhynix",
+          "intel",
+          "nvidia"
+        ]
+      },
+      "topics": [
+        "hbm",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://semiengineering.com/chip-industry-two-weeks-in-review/"
+    },
+    {
+      "rank": 2,
+      "event_id": "intel-2026-12-31-012",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及",
+        "涉及 AI 伺服器"
+      ],
+      "title": "AWS hikes Nvidia B200 reservation rates by 10%",
+      "companies": [
+        "intel",
+        "nvidia",
+        "aws"
+      ],
+      "related": {
+        "customers": [
+          "aws"
+        ],
+        "suppliers": [
+          "intel",
+          "nvidia"
+        ]
+      },
+      "topics": [
+        "ai_server",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung-2026-12-31-032",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及 HBM",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "NVIDIA Taps Jensen Huang’s Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+      "companies": [
+        "samsung",
+        "broadcom",
+        "amd",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "amd",
+          "nvidia"
+        ],
+        "suppliers": [
+          "samsung"
+        ]
+      },
+      "topics": [
+        "hbm",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/"
+    },
+    {
+      "rank": 4,
+      "event_id": "supermicro-2026-12-31-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Nvidia employee was 'paid off', Supermicro shareholder suit alleges",
+      "companies": [
+        "supermicro",
+        "intel",
+        "nvidia"
+      ],
+      "related": {
+        "customers": [
+          "supermicro"
+        ],
+        "suppliers": [
+          "intel",
+          "nvidia"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "onsemi-2026-12-31-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
+      "companies": [
+        "onsemi",
+        "asml"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "hbm": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 27,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "advanced_packaging": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ai_server": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "nand_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "ddr5": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "intel",
+      "to": "nvidia",
+      "relation": "supplier_customer",
+      "co_mention_count": 3,
+      "topics": [
+        "ai_server",
+        "industry_general",
+        "hbm"
+      ]
+    },
+    {
+      "from": "nvidia",
+      "to": "supermicro",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 34,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 24,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "intel",
+        "count": 7
+      },
+      {
+        "id": "nvidia",
+        "count": 7
+      },
+      {
+        "id": "skhynix",
+        "count": 2
+      },
+      {
+        "id": "supermicro",
+        "count": 2
+      },
+      {
+        "id": "samsung",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 27
+      },
+      {
+        "id": "capacity",
+        "count": 5
+      },
+      {
+        "id": "hbm",
+        "count": 2
+      },
+      {
+        "id": "ai_server",
+        "count": 2
+      },
+      {
+        "id": "capex",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 301,
+    "dup_title": 91,
+    "too_old": 98,
+    "gate1_blocked": 57,
+    "gate2_blocked": 19,
+    "passed": 36,
+    "pass_rate": "17.1%",
+    "gate2_block_rate": "9.0%",
+    "gate2_samples": [
+      "6 ways to stick to your 2027 resolutions with Search",
+      "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+      "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+      "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+      "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 34 則事件，焦點為英特爾、輝達、SK海力士相關動態：「Chip Industry Two Weeks In Review」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Chip Industry Two Weeks In Review（HBM、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "AWS hikes Nvidia B200 reservation rates by 10%（AI 伺服器、半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
