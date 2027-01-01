@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T16:14:51",
+  "updated_at": "2027-01-01T16:33:20",
   "etfs": {
     "SMH": {
       "name": "VanEck Semiconductor ETF",
-      "latest_price": 431.0,
-      "daily_change_pct": -2.02,
-      "flow_5d": 4512132,
-      "flow_20d": -261756939,
-      "flow_trend": "inflow",
+      "latest_price": 431.04,
+      "daily_change_pct": -2.01,
+      "flow_5d": -36998077,
+      "flow_20d": -303267148,
+      "flow_trend": "outflow",
       "daily_flow": [
         {
           "date": "2026-11-18",
@@ -185,18 +185,18 @@
         },
         {
           "date": "2026-12-31",
-          "flow": -15678208,
-          "volume": 1763578,
-          "change_pct": -2.02
+          "flow": -57188417,
+          "volume": 6461968,
+          "change_pct": -2.01
         }
       ]
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
-      "latest_price": 135.56,
-      "daily_change_pct": -2.29,
-      "flow_5d": -17136834,
-      "flow_20d": -415603912,
+      "latest_price": 135.67,
+      "daily_change_pct": -2.21,
+      "flow_5d": -53888108,
+      "flow_20d": -452355186,
       "flow_trend": "outflow",
       "daily_flow": [
         {
@@ -375,18 +375,18 @@
         },
         {
           "date": "2026-12-31",
-          "flow": -21468543,
-          "volume": 6772411,
-          "change_pct": -2.29
+          "flow": -58219817,
+          "volume": 19026084,
+          "change_pct": -2.21
         }
       ]
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor ETF",
-      "latest_price": 73.57,
-      "daily_change_pct": -2.18,
-      "flow_5d": -73495,
-      "flow_20d": -8180377,
+      "latest_price": 73.52,
+      "daily_change_pct": -2.25,
+      "flow_5d": -2073752,
+      "flow_20d": -10180634,
       "flow_trend": "outflow",
       "daily_flow": [
         {
@@ -565,9 +565,9 @@
         },
         {
           "date": "2026-12-31",
-          "flow": -451369,
-          "volume": 275225,
-          "change_pct": -2.18
+          "flow": -2451626,
+          "volume": 1450666,
+          "change_pct": -2.25
         }
       ]
     }
