@@ -1,0 +1,244 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:16:39.064334Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "amd-2027-01-02-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Loongson’s Claim That Its 3B6600 ‘Teens-nm’ Chip Matches Intel And AMD 7nm & 3nm Chips Comes Without A Single Named Benchmark Or Rival Product",
+      "companies": [
+        "amd",
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/loongsons-claim-that-its-3b6600-teens-nm-chip-matches-intel-and-amd-7nm-3nm-chips-comes-without-a-single-named-benchmark-or-rival-product/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2027-01-02-012",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "涉及產能"
+      ],
+      "title": "Elden Ring: Heirs of the Nightfall Mod Turns Nightreign Into a Persistent Story Expansion, as Elden Ring and Shadow of the Erdtree Remain Playable",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://wccftech.com/elden-ring-heirs-of-the-nightfall-mod-nightreign-story-expansion/"
+    },
+    {
+      "rank": 3,
+      "event_id": "nvidia-2027-01-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval",
+      "companies": [
+        "nvidia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
+    },
+    {
+      "rank": 5,
+      "event_id": "intel-2027-01-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones",
+      "companies": [
+        "intel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 12,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nvidia",
+        "count": 3
+      },
+      {
+        "id": "intel",
+        "count": 3
+      },
+      {
+        "id": "google",
+        "count": 1
+      },
+      {
+        "id": "microsoft",
+        "count": 1
+      },
+      {
+        "id": "amd",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "inventory",
+        "count": 3
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 311,
+    "dup_title": 120,
+    "too_old": 99,
+    "gate1_blocked": 57,
+    "gate2_blocked": 12,
+    "passed": 23,
+    "pass_rate": "12.0%",
+    "gate2_block_rate": "6.3%",
+    "gate2_samples": [
+      "6 ways to stick to your 2027 resolutions with Search",
+      "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+      "Classic GTA trilogy runs on a 3D printer’s built-in screen with no PC streaming involved",
+      "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT",
+      "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為輝達、英特爾、GCP相關動態：「Loongson’s Claim That Its 3B6600 ‘Teens-nm’ Chip Matches ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Loongson’s Claim That Its 3B6600 ‘Teens-nm’ Chip Matches Intel And AMD 7nm & ...（半導體/記憶體通用）",
+        "level": "red"
+      },
+      {
+        "text": "Elden Ring: Heirs of the Nightfall Mod Turns Nightreign Into a Persistent Sto...（產能）",
+        "level": "green"
+      },
+      {
+        "text": "庫存話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
